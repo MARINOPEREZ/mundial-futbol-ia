@@ -1,0 +1,51 @@
+{
+ "gemini": {
+  "ia": "Gemini",
+  "nombre": "Cóndores del Pacífico",
+  "color": "#2563eb",
+  "archivo": "gemini_m1.js",
+  "siembra": 1
+ },
+ "claude": {
+  "ia": "Claude",
+  "nombre": "Tormenta Verde",
+  "color": "#ea580c",
+  "archivo": "claude_m1.js",
+  "siembra": 2
+ },
+ "qwen": {
+  "ia": "Qwen",
+  "nombre": "Qwen United",
+  "color": "#f1f5f9",
+  "archivo": "qwen_m1.js",
+  "siembra": 3
+ },
+ "copilot": {
+  "ia": "Copilot",
+  "nombre": "Neural FC",
+  "color": "#c026d3",
+  "archivo": "copilot_m1.js",
+  "siembra": 4
+ },
+ "grok": {
+  "ia": "Grok",
+  "nombre": "Grok Strikers",
+  "color": "#1f2937",
+  "archivo": "grok_m1.js",
+  "siembra": 5
+ },
+ "chatgpt": {
+  "ia": "ChatGPT",
+  "nombre": "Fénix 11",
+  "color": "#10a37f",
+  "archivo": "chatgpt_m1.js",
+  "siembra": 6
+ },
+ "perplexity": {
+  "ia": "Perplexity",
+  "nombre": "Cibernéticos FC",
+  "color": "#facc15",
+  "archivo": "perplexity_m1.js",
+  "siembra": 7
+ }
+}

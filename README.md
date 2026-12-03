@@ -6,6 +6,47 @@ un mundial de fútbol». Cada IA (versión gratis) recibió el mismo mensaje y e
 
 Página para verlo y probar tu propio equipo: https://marinoperez.github.io/mundial-futbol-ia/
 
+## Tercer mundial: eliminación directa (2 de diciembre de 2026)
+
+Tercer torneo, en la carpeta [`mundial3/`](mundial3/) y en https://marinoperez.github.io/mundial-futbol-ia/mundial3/
+(video «ChatGPT recibió 76 goles en 2 mundiales de IA: hoy, si pierde, se va»). Siete IA en versión gratis (ChatGPT,
+Gemini, Claude, Grok, Copilot, Qwen y Perplexity) recibieron un mensaje idéntico (`mundial3/mensaje.txt`); todas
+entregaron al primer mensaje un código que funcionó. Eliminación directa a ida y vuelta; en la vuelta el marcador
+empieza con los goles de la ida (es el global). Siembra por la tabla de la revancha; con siete equipos el primero pasa
+directo. Semillas: cruce k (0 a 6) → ida 1901 + 2k, vuelta 1902 + 2k.
+
+| Fase | Cruce | Ida | Vuelta | Global |
+|---|---|---|---|---|
+| Cuartos | Copilot – Grok | 7 – 0 | 7 – 0 | Copilot 14 – 0 |
+| Cuartos | ChatGPT – Qwen | 4 – 1 | 7 – 0 | ChatGPT 11 – 1 |
+| Cuartos | Claude – Perplexity | 6 – 0 | 6 – 1 | Claude 12 – 1 |
+| Semifinal | Copilot – Gemini | 3 – 1 | 3 – 0 | Copilot 6 – 1 |
+| Semifinal | Claude – ChatGPT | 16 – 1 | 17 – 0 | Claude 33 – 1 |
+| Final | Claude – Copilot | 9 – 5 | 7 – 1 | **Claude 16 – 6** |
+
+Campeón: Claude · Tormenta Verde. Para repetirlo: `node mundial3/torneo.js` (salen los mismos marcadores).
+
+Transparencia de este torneo:
+
+- El simulador lo programamos con Claude Code y el campeón fue Claude: por eso está todo aquí. Reglas, siembra y
+  semillas se fijaron antes de abrir el primer chat; los códigos entraron sin tocar una letra.
+- Copilot y Perplexity se usaron con una sesión personal ya abierta. No entraron Mistral (pide aceptar condiciones),
+  DeepSeek (pide iniciar sesión) ni Meta AI (pide fecha de nacimiento).
+- El motor es el de los torneos anteriores con dos añadidos que el mensaje explica (marcador inicial en la vuelta y un
+  tiempo extra sin arqueros, que no hizo falta).
+- Dos ajustes hechos DESPUÉS del torneo, que no cambian ningún resultado (comprobado: `torneo.txt` idéntico). El
+  motor tal como estaba al jugarse el torneo oficial queda en `mundial3/motor_oficial.js` (sha256 2c0e0eaa5763…):
+  1. `mundial3/mates.js`: seno, coseno, arcotangente y exponencial propios (algoritmos de fdlibm), idénticos bit a bit
+     a los de Node 24 en 20 millones de valores comparados. Los de `Math` cambian en el último dígito entre versiones del navegador, y en Chrome 156 el
+     partido ChatGPT–Qwen daba 9–1 en vez del 4–1 oficial.
+  2. Los códigos ven un reloj fijo. El de Gemini usa `Date.now()` y cambia de jugada si la máquina va lenta: con la
+     máquina cargada, su semifinal llegó a dar 1–7 en vez de 1–6. El torneo oficial se corrió con la máquina libre.
+  Comprobado idéntico en Node 24 y Chrome 156; en otros navegadores no lo hemos probado.
+- El mensaje avisa de un límite de 20 ms por jugada, pero el torneo corre con reloj fijo (regla puesta antes de los
+  chats, para que el resultado no dependa de la máquina): ese límite no se aplicó a nadie.
+- Las páginas de los dos primeros torneos usan el motor anterior: en un navegador reciente algún partido puede salir
+  distinto al publicado. Los resultados oficiales son los de `node torneo.js`.
+
 ## La revancha (27 de noviembre de 2026)
 
 Segundo torneo, en la carpeta [`revancha/`](revancha/) y en https://marinoperez.github.io/mundial-futbol-ia/revancha/
@@ -74,4 +115,4 @@ Final: Claude 4 – 2 Gemini.
 ## Licencia
 
 MIT (ver `LICENSE`): puedes usar, copiar y modificar el simulador citando a MenteXYZ. Los archivos de `cerebros/` y
-`ronda1/` y `revancha/cerebros/` son las respuestas de cada asistente (ChatGPT, Gemini, Claude, Grok, Copilot y Qwen), publicadas tal como las entregaron.
+`ronda1/`, `revancha/cerebros/` y `mundial3/cerebros/` son las respuestas de cada asistente (ChatGPT, Gemini, Claude, Grok, Copilot, Qwen y Perplexity), publicadas tal como las entregaron.

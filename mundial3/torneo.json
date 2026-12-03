@@ -1,0 +1,1810 @@
+{
+ "sembrados": [
+  "gemini",
+  "claude",
+  "qwen",
+  "copilot",
+  "grok",
+  "chatgpt",
+  "perplexity"
+ ],
+ "cuartos": [
+  {
+   "k": 0,
+   "nombre": "CUARTOS 1 · 1.º contra 8.º",
+   "directo": true,
+   "pasa": "gemini"
+  },
+  {
+   "k": 1,
+   "nombre": "CUARTOS 2 · 4.º contra 5.º",
+   "mejor": "copilot",
+   "peor": "grok",
+   "ida": {
+    "local": "grok",
+    "visita": "copilot",
+    "semilla": 1903,
+    "resumen": {
+     "semilla": 1903,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      0,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Grok Strikers",
+       "goles": 0,
+       "tiros": 3,
+       "pases": 82,
+       "pateos": 277,
+       "centros": 1,
+       "cabezazos": 2,
+       "voleas": 3,
+       "chilenas": 0,
+       "posesion": 41,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Neural FC",
+       "goles": 7,
+       "tiros": 40,
+       "pases": 143,
+       "pateos": 194,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 2,
+       "posesion": 59,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 70.8333333333306,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        1
+       ]
+      },
+      {
+       "t": 107.33333333332853,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        2
+       ]
+      },
+      {
+       "t": 138.28333333333552,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        0,
+        3
+       ]
+      },
+      {
+       "t": 162.20000000002122,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        4
+       ]
+      },
+      {
+       "t": 191.80000000004478,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        0,
+        5
+       ]
+      },
+      {
+       "t": 225.15000000007132,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        0,
+        6
+       ]
+      },
+      {
+       "t": 291.2500000000638,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "vuelta": {
+    "local": "copilot",
+    "visita": "grok",
+    "semilla": 1904,
+    "resumen": {
+     "semilla": 1904,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      7,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Neural FC",
+       "goles": 14,
+       "tiros": 34,
+       "pases": 197,
+       "pateos": 215,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 1,
+       "posesion": 60,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Grok Strikers",
+       "goles": 0,
+       "tiros": 3,
+       "pases": 62,
+       "pateos": 294,
+       "centros": 0,
+       "cabezazos": 1,
+       "voleas": 5,
+       "chilenas": 0,
+       "posesion": 40,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 33.84999999999936,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        8,
+        0
+       ]
+      },
+      {
+       "t": 53.39999999999825,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        9,
+        0
+       ]
+      },
+      {
+       "t": 125.21666666666084,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        10,
+        0
+       ]
+      },
+      {
+       "t": 213.15000000006177,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        11,
+        0
+       ]
+      },
+      {
+       "t": 310.7666666667127,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        12,
+        0
+       ]
+      },
+      {
+       "t": 330.26666666669496,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        13,
+        0
+       ]
+      },
+      {
+       "t": 340.51666666668564,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        14,
+        0
+       ]
+      }
+     ]
+    }
+   },
+   "global": [
+    14,
+    0
+   ],
+   "pasa": "copilot",
+   "sorteo": false,
+   "eliminado": "grok"
+  },
+  {
+   "k": 2,
+   "nombre": "CUARTOS 3 · 3.º contra 6.º",
+   "mejor": "qwen",
+   "peor": "chatgpt",
+   "ida": {
+    "local": "chatgpt",
+    "visita": "qwen",
+    "semilla": 1905,
+    "resumen": {
+     "semilla": 1905,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      0,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Fénix 11",
+       "goles": 4,
+       "tiros": 214,
+       "pases": 3095,
+       "pateos": 632,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 80,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Qwen United",
+       "goles": 1,
+       "tiros": 14,
+       "pases": 488,
+       "pateos": 349,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 20,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 74.98333333333036,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 8,
+       "propia": false,
+       "marcador": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": 112.21666666666158,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 0,
+       "propia": true,
+       "marcador": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": 264.86666666675444,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 3,
+       "propia": false,
+       "marcador": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": 303.46666666671933,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 5,
+       "propia": false,
+       "marcador": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": 316.83333333337384,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": true,
+       "marcador": [
+        4,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   "vuelta": {
+    "local": "qwen",
+    "visita": "chatgpt",
+    "semilla": 1906,
+    "resumen": {
+     "semilla": 1906,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      1,
+      4
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Qwen United",
+       "goles": 1,
+       "tiros": 5,
+       "pases": 592,
+       "pateos": 387,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 30,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Fénix 11",
+       "goles": 11,
+       "tiros": 299,
+       "pases": 2548,
+       "pateos": 587,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 70,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 67.09999999999748,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 5,
+       "propia": false,
+       "marcador": [
+        1,
+        5
+       ]
+      },
+      {
+       "t": 76.89999999999692,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        1,
+        6
+       ]
+      },
+      {
+       "t": 98.61666666666235,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        1,
+        7
+       ]
+      },
+      {
+       "t": 114.1999999999948,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        1,
+        8
+       ]
+      },
+      {
+       "t": 131.71666666666363,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        1,
+        9
+       ]
+      },
+      {
+       "t": 225.60000000007167,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 2,
+       "propia": false,
+       "marcador": [
+        1,
+        10
+       ]
+      },
+      {
+       "t": 292.9666666667289,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 7,
+       "propia": false,
+       "marcador": [
+        1,
+        11
+       ]
+      }
+     ]
+    }
+   },
+   "global": [
+    1,
+    11
+   ],
+   "pasa": "chatgpt",
+   "sorteo": false,
+   "eliminado": "qwen"
+  },
+  {
+   "k": 3,
+   "nombre": "CUARTOS 4 · 2.º contra 7.º",
+   "mejor": "claude",
+   "peor": "perplexity",
+   "ida": {
+    "local": "perplexity",
+    "visita": "claude",
+    "semilla": 1907,
+    "resumen": {
+     "semilla": 1907,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      0,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Cibernéticos FC",
+       "goles": 0,
+       "tiros": 5,
+       "pases": 58,
+       "pateos": 167,
+       "centros": 0,
+       "cabezazos": 1,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 42,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Tormenta Verde",
+       "goles": 6,
+       "tiros": 53,
+       "pases": 93,
+       "pateos": 243,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 58,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 33.08333333333274,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        0,
+        1
+       ]
+      },
+      {
+       "t": 54.049999999998214,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        2
+       ]
+      },
+      {
+       "t": 111.74999999999494,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        3
+       ]
+      },
+      {
+       "t": 152.98333333334722,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        0,
+        4
+       ]
+      },
+      {
+       "t": 169.2833333333602,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        5
+       ]
+      },
+      {
+       "t": 270.4166666667494,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        6
+       ]
+      }
+     ]
+    }
+   },
+   "vuelta": {
+    "local": "claude",
+    "visita": "perplexity",
+    "semilla": 1908,
+    "resumen": {
+     "semilla": 1908,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      6,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Tormenta Verde",
+       "goles": 12,
+       "tiros": 60,
+       "pases": 97,
+       "pateos": 245,
+       "centros": 2,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 58,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Cibernéticos FC",
+       "goles": 1,
+       "tiros": 7,
+       "pases": 52,
+       "pateos": 165,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 42,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 85.04999999999646,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        7,
+        0
+       ]
+      },
+      {
+       "t": 89.86666666666285,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        7,
+        1
+       ]
+      },
+      {
+       "t": 149.65000000001123,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        8,
+        1
+       ]
+      },
+      {
+       "t": 167.13333333335848,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        9,
+        1
+       ]
+      },
+      {
+       "t": 205.4000000000556,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        10,
+        1
+       ]
+      },
+      {
+       "t": 312.53333333337775,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        11,
+        1
+       ]
+      },
+      {
+       "t": 355.9666666666716,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        12,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   "global": [
+    12,
+    1
+   ],
+   "pasa": "claude",
+   "sorteo": false,
+   "eliminado": "perplexity"
+  }
+ ],
+ "semis": [
+  {
+   "k": 4,
+   "nombre": "SEMIFINAL 1",
+   "mejor": "gemini",
+   "peor": "copilot",
+   "ida": {
+    "local": "copilot",
+    "visita": "gemini",
+    "semilla": 1909,
+    "resumen": {
+     "semilla": 1909,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      0,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Neural FC",
+       "goles": 3,
+       "tiros": 26,
+       "pases": 158,
+       "pateos": 131,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 46,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Cóndores del Pacífico",
+       "goles": 1,
+       "tiros": 21,
+       "pases": 20,
+       "pateos": 79,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 54,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 147.81666666667644,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": 193.1000000000458,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": 256.1500000000957,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 7,
+       "propia": false,
+       "marcador": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": 294.73333333339394,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   "vuelta": {
+    "local": "gemini",
+    "visita": "copilot",
+    "semilla": 1910,
+    "resumen": {
+     "semilla": 1910,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      1,
+      3
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Cóndores del Pacífico",
+       "goles": 1,
+       "tiros": 13,
+       "pases": 27,
+       "pateos": 92,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 54,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Neural FC",
+       "goles": 6,
+       "tiros": 45,
+       "pases": 89,
+       "pateos": 152,
+       "centros": 0,
+       "cabezazos": 1,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 46,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 115.08333333332808,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": 162.53333333335482,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        1,
+        5
+       ]
+      },
+      {
+       "t": 211.4500000000604,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        1,
+        6
+       ]
+      }
+     ]
+    }
+   },
+   "global": [
+    1,
+    6
+   ],
+   "pasa": "copilot",
+   "sorteo": false,
+   "eliminado": "gemini"
+  },
+  {
+   "k": 5,
+   "nombre": "SEMIFINAL 2",
+   "mejor": "claude",
+   "peor": "chatgpt",
+   "ida": {
+    "local": "chatgpt",
+    "visita": "claude",
+    "semilla": 1911,
+    "resumen": {
+     "semilla": 1911,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      0,
+      0
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Fénix 11",
+       "goles": 1,
+       "tiros": 73,
+       "pases": 1760,
+       "pateos": 384,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 50,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Tormenta Verde",
+       "goles": 16,
+       "tiros": 62,
+       "pases": 59,
+       "pateos": 288,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 50,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 8.38333333333333,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        1
+       ]
+      },
+      {
+       "t": 22.66666666666666,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        0,
+        2
+       ]
+      },
+      {
+       "t": 35.79999999999925,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 3,
+       "propia": true,
+       "marcador": [
+        0,
+        3
+       ]
+      },
+      {
+       "t": 44.583333333332085,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        4
+       ]
+      },
+      {
+       "t": 53.416666666664916,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        5
+       ]
+      },
+      {
+       "t": 62.96666666666437,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        6
+       ]
+      },
+      {
+       "t": 71.83333333333054,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        7
+       ]
+      },
+      {
+       "t": 91.46666666666276,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        0,
+        8
+       ]
+      },
+      {
+       "t": 138.26666666666884,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        0,
+        9
+       ]
+      },
+      {
+       "t": 146.2000000000085,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        10
+       ]
+      },
+      {
+       "t": 155.9833333333496,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        11
+       ]
+      },
+      {
+       "t": 178.61666666670095,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        12
+       ]
+      },
+      {
+       "t": 219.78333333340038,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        13
+       ]
+      },
+      {
+       "t": 228.35000000007386,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        14
+       ]
+      },
+      {
+       "t": 244.05000000008636,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        15
+       ]
+      },
+      {
+       "t": 294.96666666672706,
+       "tipo": "gol",
+       "equipo": 1,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        0,
+        16
+       ]
+      },
+      {
+       "t": 326.3333333333652,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        1,
+        16
+       ]
+      }
+     ]
+    }
+   },
+   "vuelta": {
+    "local": "claude",
+    "visita": "chatgpt",
+    "semilla": 1912,
+    "resumen": {
+     "semilla": 1912,
+     "prorroga": false,
+     "mitad": 2,
+     "inicial": [
+      16,
+      1
+     ],
+     "duracion": 360.00000000000125,
+     "equipos": [
+      {
+       "nombre": "Tormenta Verde",
+       "goles": 33,
+       "tiros": 69,
+       "pases": 54,
+       "pateos": 306,
+       "centros": 1,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 45,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      },
+      {
+       "nombre": "Fénix 11",
+       "goles": 1,
+       "tiros": 94,
+       "pases": 1999,
+       "pateos": 473,
+       "centros": 0,
+       "cabezazos": 0,
+       "voleas": 0,
+       "chilenas": 0,
+       "posesion": 55,
+       "fallos": 0,
+       "lentos": 0,
+       "error": ""
+      }
+     ],
+     "goles": [
+      {
+       "t": 52.66666666666496,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        17,
+        1
+       ]
+      },
+      {
+       "t": 80.2166666666634,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        18,
+        1
+       ]
+      },
+      {
+       "t": 88.24999999999628,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        19,
+        1
+       ]
+      },
+      {
+       "t": 105.48333333332863,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        20,
+        1
+       ]
+      },
+      {
+       "t": 115.61666666666139,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        21,
+        1
+       ]
+      },
+      {
+       "t": 127.21666666666073,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 4,
+       "propia": true,
+       "marcador": [
+        22,
+        1
+       ]
+      },
+      {
+       "t": 168.08333333335923,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 6,
+       "propia": false,
+       "marcador": [
+        23,
+        1
+       ]
+      },
+      {
+       "t": 175.73333333336532,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        24,
+        1
+       ]
+      },
+      {
+       "t": 217.9500000000656,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        25,
+        1
+       ]
+      },
+      {
+       "t": 227.3333333334064,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        26,
+        1
+       ]
+      },
+      {
+       "t": 239.46666666674938,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        27,
+        1
+       ]
+      },
+      {
+       "t": 258.91666666675985,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        28,
+        1
+       ]
+      },
+      {
+       "t": 275.4000000000782,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 2,
+       "propia": true,
+       "marcador": [
+        29,
+        1
+       ]
+      },
+      {
+       "t": 292.63333333339585,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        30,
+        1
+       ]
+      },
+      {
+       "t": 301.78333333338753,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        31,
+        1
+       ]
+      },
+      {
+       "t": 325.66666666669914,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 10,
+       "propia": false,
+       "marcador": [
+        32,
+        1
+       ]
+      },
+      {
+       "t": 335.4000000000236,
+       "tipo": "gol",
+       "equipo": 0,
+       "n": 9,
+       "propia": false,
+       "marcador": [
+        33,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   "global": [
+    33,
+    1
+   ],
+   "pasa": "claude",
+   "sorteo": false,
+   "eliminado": "chatgpt"
+  }
+ ],
+ "final": {
+  "k": 6,
+  "nombre": "FINAL",
+  "mejor": "claude",
+  "peor": "copilot",
+  "ida": {
+   "local": "copilot",
+   "visita": "claude",
+   "semilla": 1913,
+   "resumen": {
+    "semilla": 1913,
+    "prorroga": false,
+    "mitad": 2,
+    "inicial": [
+     0,
+     0
+    ],
+    "duracion": 360.00000000000125,
+    "equipos": [
+     {
+      "nombre": "Neural FC",
+      "goles": 5,
+      "tiros": 38,
+      "pases": 69,
+      "pateos": 153,
+      "centros": 0,
+      "cabezazos": 1,
+      "voleas": 0,
+      "chilenas": 3,
+      "posesion": 48,
+      "fallos": 0,
+      "lentos": 0,
+      "error": ""
+     },
+     {
+      "nombre": "Tormenta Verde",
+      "goles": 9,
+      "tiros": 22,
+      "pases": 86,
+      "pateos": 221,
+      "centros": 0,
+      "cabezazos": 0,
+      "voleas": 0,
+      "chilenas": 0,
+      "posesion": 52,
+      "fallos": 0,
+      "lentos": 0,
+      "error": ""
+     }
+    ],
+    "goles": [
+     {
+      "t": 7.24999999999998,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       1,
+       0
+      ]
+     },
+     {
+      "t": 81.83333333332997,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       1,
+       1
+      ]
+     },
+     {
+      "t": 116.41666666666134,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       1,
+       2
+      ]
+     },
+     {
+      "t": 128.19999999999416,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       2,
+       2
+      ]
+     },
+     {
+      "t": 136.78333333333433,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       2,
+       3
+      ]
+     },
+     {
+      "t": 155.43333333334917,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       2,
+       4
+      ]
+     },
+     {
+      "t": 179.7333333333685,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       2,
+       5
+      ]
+     },
+     {
+      "t": 187.466666666708,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       2,
+       6
+      ]
+     },
+     {
+      "t": 194.61666666671368,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       3,
+       6
+      ]
+     },
+     {
+      "t": 220.25000000006742,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       3,
+       7
+      ]
+     },
+     {
+      "t": 235.15000000007927,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       3,
+       8
+      ]
+     },
+     {
+      "t": 321.5500000000362,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       4,
+       8
+      ]
+     },
+     {
+      "t": 337.0833333333554,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       4,
+       9
+      ]
+     },
+     {
+      "t": 359.3666666666685,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       5,
+       9
+      ]
+     }
+    ]
+   }
+  },
+  "vuelta": {
+   "local": "claude",
+   "visita": "copilot",
+   "semilla": 1914,
+   "resumen": {
+    "semilla": 1914,
+    "prorroga": false,
+    "mitad": 2,
+    "inicial": [
+     9,
+     5
+    ],
+    "duracion": 360.00000000000125,
+    "equipos": [
+     {
+      "nombre": "Tormenta Verde",
+      "goles": 16,
+      "tiros": 25,
+      "pases": 101,
+      "pateos": 247,
+      "centros": 1,
+      "cabezazos": 0,
+      "voleas": 0,
+      "chilenas": 0,
+      "posesion": 50,
+      "fallos": 0,
+      "lentos": 0,
+      "error": ""
+     },
+     {
+      "nombre": "Neural FC",
+      "goles": 6,
+      "tiros": 36,
+      "pases": 130,
+      "pateos": 150,
+      "centros": 0,
+      "cabezazos": 2,
+      "voleas": 0,
+      "chilenas": 1,
+      "posesion": 50,
+      "fallos": 0,
+      "lentos": 0,
+      "error": ""
+     }
+    ],
+    "goles": [
+     {
+      "t": 76.93333333333025,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       10,
+       5
+      ]
+     },
+     {
+      "t": 118.94999999999453,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       11,
+       5
+      ]
+     },
+     {
+      "t": 135.55,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       12,
+       5
+      ]
+     },
+     {
+      "t": 250.8333333334251,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       13,
+       5
+      ]
+     },
+     {
+      "t": 274.6500000000789,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       14,
+       5
+      ]
+     },
+     {
+      "t": 282.6833333334049,
+      "tipo": "gol",
+      "equipo": 1,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       14,
+       6
+      ]
+     },
+     {
+      "t": 289.98333333339826,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 10,
+      "propia": false,
+      "marcador": [
+       15,
+       6
+      ]
+     },
+     {
+      "t": 331.10000000002753,
+      "tipo": "gol",
+      "equipo": 0,
+      "n": 9,
+      "propia": false,
+      "marcador": [
+       16,
+       6
+      ]
+     }
+    ]
+   }
+  },
+  "global": [
+   16,
+   6
+  ],
+  "pasa": "claude",
+  "sorteo": false,
+  "eliminado": "copilot"
+ },
+ "campeon": "claude"
+}
