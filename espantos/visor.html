@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La noche de los espantos · visor del motor</title>
+<!-- Visor 2D para depurar el motor y para ver una noche desde arriba. NO es la imagen final del video.
+     Se abre directamente (doble clic) o con ?semilla=N&vel=4. No usa nada de internet.
+     Lee mates.js, casa.js, motor.js y tontos/paquete.js (lo arma `node personajes.js` o cualquier corrida de noches.js). -->
+<style>
+  html, body { margin: 0; background: #0b0d12; color: #d8dbe2; font: 13px/1.35 system-ui, "Segoe UI", sans-serif; }
+  #barra { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px; background: #141821; border-bottom: 1px solid #262c3a; }
+  #barra b { color: #f3d27a; margin-right: 8px; }
+  button, select, input { background: #222838; color: #e6e8ee; border: 1px solid #39425a; border-radius: 4px; padding: 4px 8px; font: inherit; }
+  button:hover { background: #2c3550; cursor: pointer; }
+  input[type=number] { width: 64px; }
+  label { display: inline-flex; align-items: center; gap: 4px; }
+  #cuerpo { display: flex; gap: 12px; padding: 12px; align-items: flex-start; }
+  canvas { background: #06070a; border: 1px solid #262c3a; max-width: 100%; height: auto; }
+  #lado { width: 330px; flex: none; }
+  #reloj { font-size: 22px; font-variant-numeric: tabular-nums; color: #fff; }
+  #fase { color: #9fb4ff; margin-bottom: 8px; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 8px; }
+  td { padding: 2px 4px; border-bottom: 1px solid #1c2130; vertical-align: top; }
+  .punto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+  .tenue { color: #8189a0; }
+  #sucesos { height: 250px; overflow: hidden; font-size: 12px; color: #b9bfd0; border-top: 1px solid #262c3a; padding-top: 6px; }
+  #sucesos div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #aviso { color: #ff9c9c; padding: 0 12px; }
+</style>
+</head>
+<body>
+<div id="barra">
+  <b>La noche de los espantos</b>
+  <button id="pausa">Pausa</button>
+  <button id="reiniciar">Reiniciar</button>
+  <label>Velocidad <select id="vel"><option>0.5</option><option>1</option><option>2</option><option selected>4</option><option>8</option><option>16</option><option>32</option></select>×</label>
+  <label>Semilla <button id="menos">◀</button><input id="semilla" type="number" min="1" value="1"><button id="mas">▶</button></label>
+  <label><input id="verRuido" type="checkbox" checked> ruido</label>
+  <label><input id="verCono" type="checkbox" checked> vista de Juan</label>
+  <label><input id="verNombres" type="checkbox" checked> nombres</label>
+  <span class="tenue">espacio = pausa · ← → = otra noche · + − = velocidad</span>
+</div>
+<div id="aviso"></div>
+<div id="cuerpo">
+  <canvas id="lienzo" width="858" height="624"></canvas>
+  <div id="lado">
+    <div id="reloj">0.0 s</div>
+    <div id="fase"></div>
+    <table id="tabla"></table>
+    <div id="sucesos"></div>
+  </div>
+</div>
+<script src="mates.js"></script>
+<script src="casa.js"></script>
+<script src="motor.js"></script>
+<script src="tontos/paquete.js"></script>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  var M = window.Espantos, CASA = window.Casa && window.Casa.casona, TONTOS = window.TONTOS;
+  if (!M || !CASA || !TONTOS) {
+    el("aviso").textContent = "Falta " + (!M ? "motor.js" : !CASA ? "casa.js" : "tontos/paquete.js (se arma con: node personajes.js)") + ". Abre visor.html desde la carpeta juego.";
+    return;
+  }
+  M.blindar();                                    // como en el torneo: las piezas del lenguaje quedan congeladas
+  var C = M.C, ESC = 26, MARGEN_ABAJO = 26;
+  var lienzo = el("lienzo"), g = lienzo.getContext("2d");
+  lienzo.width = CASA.ancho * ESC; lienzo.height = CASA.alto * ESC + MARGEN_ABAJO;
+
+  var parametros = new URLSearchParams(location.search);
+  var semilla = Math.max(1, parseInt(parametros.get("semilla") || "1", 10) || 1);
+  var vel = parseFloat(parametros.get("vel") || "4") || 4;
+  var enPausa = parametros.get("pausa") === "1";
+  var noche = null, deuda = 0, antes = null, caidos = [], vistos = 0;
+
+  var COLOR_SALA = { pasillo: "#1b1f2b", sala: "#232838", patio: "#1d2a22" };
+  var NOMBRE_ESPANTO = { llorona: "La Llorona", juan: "Juan Machete" };
+
+  function nueva() {
+    var reparto = M.calendario(TONTOS.length, semilla);
+    noche = new M.Noche(reparto.map(function (r) { return Object.assign({}, TONTOS[r.cual], { entrada: r.entrada }); }), { semilla: semilla, grabar: false });
+    deuda = 0; caidos = []; vistos = 0;
+    el("semilla").value = semilla;
+    el("sucesos").innerHTML = "";
+    try { history.replaceState(null, "", "?semilla=" + semilla + "&vel=" + vel); } catch (e) { /* al abrirlo como archivo puede no dejar */ }
+  }
+
+  // ---- Dibujo ------------------------------------------------------------------------------------------------------
+  function px(v) { return v * ESC; }
+  function circulo(x, y, r, relleno, borde, ancho) {
+    g.beginPath(); g.arc(px(x), px(y), r, 0, Math.PI * 2);
+    if (relleno) { g.fillStyle = relleno; g.fill(); }
+    if (borde) { g.strokeStyle = borde; g.lineWidth = ancho || 1; g.stroke(); }
+  }
+  function texto(t, x, y, color, tam, alinear) {
+    g.font = (tam || 11) + "px system-ui, sans-serif"; g.textAlign = alinear || "center"; g.fillStyle = color || "#fff"; g.fillText(t, x, y);
+  }
+  function dibujarCasa() {
+    var x, y, k, s;
+    g.fillStyle = "#06070a"; g.fillRect(0, 0, lienzo.width, lienzo.height);
+    for (y = 0; y < CASA.alto; y++) for (x = 0; x < CASA.ancho; x++) {
+      k = CASA.salaDe[x + y * CASA.ancho];
+      if (k < 0) { g.fillStyle = "#3a3f4d"; g.fillRect(px(x), px(y), ESC, ESC); g.fillStyle = "#2c303b"; g.fillRect(px(x) + 1, px(y) + 1, ESC - 2, ESC - 2); continue; }
+      g.fillStyle = COLOR_SALA[CASA.salas[k].tipo] || "#232838"; g.fillRect(px(x), px(y), ESC, ESC);
+      g.strokeStyle = "rgba(255,255,255,0.03)"; g.lineWidth = 1; g.strokeRect(px(x) + 0.5, px(y) + 0.5, ESC - 1, ESC - 1);
+    }
+    for (k = 0; k < CASA.puertas.length; k++) { g.fillStyle = "rgba(190,150,90,0.25)"; g.fillRect(px(CASA.puertas[k].x - 0.5) + 2, px(CASA.puertas[k].y - 0.5) + 2, ESC - 4, ESC - 4); }
+    for (k = 0; k < CASA.salas.length; k++) {
+      s = CASA.salas[k];
+      if (s.tipo === "pasillo") continue;
+      texto(s.nombre.replace(/^(el|la) /, "").toUpperCase(), px((s.x0 + s.x1) / 2), px(s.y0) + 13, "rgba(255,255,255,0.22)", 10);
+    }
+    for (k = 0; k < CASA.sitiosLlave.length; k++) {                    // sitios donde puede haber llave
+      s = CASA.sitiosLlave[k]; g.strokeStyle = "rgba(243,210,122,0.25)"; g.lineWidth = 1; g.strokeRect(px(s.x) - 5, px(s.y) - 5, 10, 10);
+    }
+    // El portón, al sur del zaguán
+    g.fillStyle = "#c58a2b"; g.fillRect(px(CASA.porton.x - 0.5), px(CASA.porton.y + 0.5) - 3, ESC, 7);
+    texto("PORTÓN", px(CASA.porton.x), px(CASA.alto) + 15, "#c58a2b", 11);
+  }
+  function dibujarEscondites() {
+    for (var k = 0; k < CASA.escondites.length; k++) {
+      var h = CASA.escondites[k], ocupante = null;
+      for (var i = 0; i < noche.exploradores.length; i++) if (noche.exploradores[i].estado === 1 && noche.exploradores[i].escondite === h.id) ocupante = noche.exploradores[i];
+      g.fillStyle = ocupante ? "#5a4326" : "#3b2f20"; g.fillRect(px(h.x) - 9, px(h.y) - 9, 18, 18);
+      g.strokeStyle = ocupante ? ocupante.color : "#7a6340"; g.lineWidth = ocupante ? 3 : 1; g.strokeRect(px(h.x) - 9, px(h.y) - 9, 18, 18);
+      if (ocupante && el("verNombres").checked) texto(ocupante.nombre, px(h.x), px(h.y) - 13, ocupante.color, 10);
+    }
+  }
+  function dibujarLlaves() {
+    for (var k = 0; k < noche.llaves.length; k++) {
+      var l = noche.llaves[k];
+      if (l.estado !== "suelo") continue;
+      circulo(l.x, l.y, 5, "#f3d27a", "#fff3c4", 1);
+      g.strokeStyle = "#f3d27a"; g.lineWidth = 2; g.beginPath(); g.moveTo(px(l.x) + 4, px(l.y)); g.lineTo(px(l.x) + 11, px(l.y)); g.lineTo(px(l.x) + 11, px(l.y) + 4); g.stroke();
+    }
+  }
+  function dibujarRuido() {
+    if (!el("verRuido").checked) return;
+    for (var k = 0; k < noche.ruidos.length; k++) {
+      var r = noche.ruidos[k];
+      circulo(r.x, r.y, px(r.alcance), null, "rgba(160,200,255," + (r.alcance > 8 ? 0.22 : 0.12) + ")", r.alcance > 8 ? 2 : 1);
+    }
+  }
+  function dibujarCono() {
+    var J = noche.juan;
+    if (!el("verCono").checked) return;
+    var alcance = C.JUAN_VISTA + (noche.fase === "madrugada" ? C.MADRUGADA_VISTA : 0), base = Math.atan2(J.hy, J.hx), medio = C.JUAN_CONO * Math.PI / 180;
+    g.beginPath(); g.moveTo(px(J.x), px(J.y));
+    for (var a = -medio; a <= medio + 0.001; a += medio / 12) {
+      var dx = Math.cos(base + a), dy = Math.sin(base + a), d = 0;
+      while (d < alcance && !noche.interno.pared(Math.floor(J.x + dx * (d + 0.15)), Math.floor(J.y + dy * (d + 0.15)))) d += 0.15;
+      g.lineTo(px(J.x + dx * d), px(J.y + dy * d));
+    }
+    g.closePath(); g.fillStyle = J.estado === "persigue" ? "rgba(255,70,60,0.22)" : "rgba(255,160,90,0.13)"; g.fill();
+  }
+  function dibujarEspantos() {
+    var L = noche.llorona, J = noche.juan;
+    // La Llorona: el círculo punteado es hasta donde «siente» sin oír; la línea, hacia dónde va
+    circulo(L.x, L.y, px(C.LLORONA_SIENTE), null, "rgba(190,220,255,0.25)", 1);
+    if (L.destino && L.estado !== "vaga") { g.strokeStyle = "rgba(190,220,255,0.35)"; g.setLineDash([4, 4]); g.beginPath(); g.moveTo(px(L.x), px(L.y)); g.lineTo(px(L.destino.x), px(L.destino.y)); g.stroke(); g.setLineDash([]); }
+    circulo(L.x, L.y, 9, L.llora ? "#dfe9ff" : "#8fa6d8", "#ffffff", 2);
+    texto("L", px(L.x), px(L.y) + 4, "#1b2440", 11);
+    if (el("verNombres").checked) texto("La Llorona · " + (L.pausa > 0 ? "pausa" : L.estado) + (L.llora ? " (llora)" : " (callada)"), px(L.x), px(L.y) - 14, "#cfe0ff", 10);
+    circulo(J.x, J.y, 9, "#c0392b", "#ffb3a8", 2);
+    g.strokeStyle = "#ffb3a8"; g.lineWidth = 2; g.beginPath(); g.moveTo(px(J.x), px(J.y)); g.lineTo(px(J.x + J.hx * 0.6), px(J.y + J.hy * 0.6)); g.stroke();
+    texto("J", px(J.x), px(J.y) + 4, "#fff", 11);
+    if (el("verNombres").checked) texto("Juan Machete · " + (J.pausa > 0 ? "pausa" : J.estado), px(J.x), px(J.y) + 22, "#ffb3a8", 10);
+  }
+  function dibujarExploradores() {
+    var n = noche.exploradores.length, i, e, ox, oy, k;
+    for (k = 0; k < caidos.length; k++) {                               // donde atraparon a alguien
+      g.strokeStyle = caidos[k].color; g.lineWidth = 2; g.globalAlpha = 0.6;
+      g.beginPath(); g.moveTo(px(caidos[k].x) - 5, px(caidos[k].y) - 5); g.lineTo(px(caidos[k].x) + 5, px(caidos[k].y) + 5);
+      g.moveTo(px(caidos[k].x) + 5, px(caidos[k].y) - 5); g.lineTo(px(caidos[k].x) - 5, px(caidos[k].y) + 5); g.stroke(); g.globalAlpha = 1;
+    }
+    for (i = 0; i < n; i++) {
+      e = noche.exploradores[i];
+      if (e.estado !== 0) continue;                                     // los escondidos se dibujan con su escondite
+      // Empiezan todos en el mismo punto: se separan un poquito SOLO en el dibujo para que se distingan.
+      ox = Math.cos(i * 2 * Math.PI / n) * 0.16; oy = Math.sin(i * 2 * Math.PI / n) * 0.16;
+      circulo(e.x + ox, e.y + oy, 7, e.color, e.modo === 3 ? "#ffffff" : "rgba(0,0,0,0.6)", e.modo === 3 ? 2 : 1);
+      if (e.modo === 1) circulo(e.x + ox, e.y + oy, 10, null, "rgba(255,255,255,0.35)", 1);           // en sigilo
+      if (e.llave >= 0) circulo(e.x + ox + 0.22, e.y + oy - 0.22, 3.5, "#f3d27a", "#000", 1);
+      g.fillStyle = e.agotado ? "#ff6b6b" : "#7be08a"; g.fillRect(px(e.x + ox) - 8, px(e.y + oy) + 10, 16 * e.aguante, 2);
+      if (el("verNombres").checked) texto(e.nombre, px(e.x + ox), px(e.y + oy) - 10 - (i % 2) * 9, e.color, 10);
+    }
+  }
+  function frase(v) {
+    var q = v.quien || "", esp = NOMBRE_ESPANTO[v.espanto] || "";
+    switch (v.tipo) {
+      case "oye": return "La Llorona oye a " + q + " (" + v.sala + ")";
+      case "ve": return "Juan Machete ve a " + q + " (" + v.sala + ")";
+      case "persigue": return esp + " persigue a " + q;
+      case "pierde_rastro": return esp + " pierde el rastro" + (q ? " de " + q : "");
+      case "revisa": return "La Llorona revisa " + v.escondite;
+      case "se_esconde": return q + " se esconde: " + v.escondite + (v.delatado ? " (Juan lo vio entrar)" : "");
+      case "sale_escondite": return q + " sale del escondite";
+      case "toma_llave": return q + " toma una llave (" + v.sala + ")";
+      case "llave_cae": return "La llave de " + q + " cae en " + v.sala;
+      case "atrapado": return "ATRAPADO: " + q + ", por " + esp + " (" + v.sala + ")";
+      case "escapa": return "SALE por el portón: " + q + " (" + v.puntos + " puntos)";
+      case "madrugada": return "— Madrugada: los espantos aprietan —";
+      case "amanece": return "— Amanece. Libres: " + (v.libres.length ? v.libres.join(", ") : "nadie") + " —";
+      case "fin": return "— Ya no queda nadie adentro —";
+      case "fallo": return "Fallo del código de " + q + ": " + v.texto;
+      default: return v.tipo;
+    }
+  }
+  function tablero() {
+    var i, e, filas = "", estado;
+    el("reloj").textContent = noche.t.toFixed(1) + " s  de " + C.DURACION;
+    el("fase").textContent = "semilla " + semilla + " · " + (noche.terminada ? "terminó" : noche.fase) + (noche.t < C.DESPERTAR ? " · los espantos aún no despiertan" : "") + (enPausa ? " · EN PAUSA" : "");
+    for (i = 0; i < noche.exploradores.length; i++) {
+      e = noche.exploradores[i];
+      estado = e.estado === 0 ? M.MODOS[e.modo] + (e.agotado ? " (agotado)" : "") : e.estado === 1 ? "escondido" : e.estado === 2 ? "atrapado por " + NOMBRE_ESPANTO[e.por] + " a los " + Math.round(e.tFin) + " s" : "SALIÓ a los " + Math.round(e.tFin) + " s · " + e.puntos + " pts";
+      if (noche.terminada && e.estado <= 1) estado = "libre al amanecer · " + e.puntos + " pts";
+      filas += "<tr><td><span class='punto' style='background:" + e.color + "'></span>" + e.nombre + (e.llave >= 0 ? " <span style='color:#f3d27a'>(llave)</span>" : "") + "</td><td class='" + (e.estado >= 2 ? "tenue" : "") + "'>" + estado + (e.fallos > 0 ? " · fallos " + e.fallos : "") + "</td></tr>";
+    }
+    el("tabla").innerHTML = filas;
+    for (; vistos < noche.eventos.length; vistos++) {
+      var v = noche.eventos[vistos], d = document.createElement("div");
+      if (v.tipo === "atrapado") { var quien = null; for (i = 0; i < noche.exploradores.length; i++) if (noche.exploradores[i].id === v.quien) quien = noche.exploradores[i]; caidos.push({ x: v.x, y: v.y, color: quien ? quien.color : "#fff" }); }
+      d.textContent = v.t.toFixed(1).padStart(6) + "  " + frase(v);
+      if (v.tipo === "atrapado") d.style.color = "#ff8f8f"; else if (v.tipo === "escapa") d.style.color = "#8ff0a4"; else if (v.tipo === "toma_llave") d.style.color = "#f3d27a";
+      el("sucesos").insertBefore(d, el("sucesos").firstChild);
+      while (el("sucesos").childNodes.length > 18) el("sucesos").removeChild(el("sucesos").lastChild);
+    }
+  }
+  function dibujar() {
+    dibujarCasa();
+    dibujarRuido();
+    dibujarCono();
+    dibujarEscondites();
+    dibujarLlaves();
+    dibujarExploradores();
+    dibujarEspantos();
+    if (noche.fase === "madrugada") { g.fillStyle = "rgba(60,90,200,0.08)"; g.fillRect(0, 0, lienzo.width, px(CASA.alto)); }
+    tablero();
+  }
+
+  // ---- Reloj: avanza el juego según el tiempo real y la velocidad elegida ------------------------------------------
+  function cuadro(ahora) {
+    if (antes === null) antes = ahora;
+    var dt = Math.min(0.1, (ahora - antes) / 1000); antes = ahora;
+    if (!enPausa && !noche.terminada) {
+      deuda += dt * vel;
+      var tope = 2000;
+      while (deuda >= C.DT && !noche.terminada && tope-- > 0) { noche.paso(); deuda -= C.DT; }
+    }
+    dibujar();
+    window.requestAnimationFrame(cuadro);
+  }
+
+  // ---- Controles ---------------------------------------------------------------------------------------------------
+  function ponVel(v) { vel = v; var s = el("vel"); for (var i = 0; i < s.options.length; i++) if (parseFloat(s.options[i].value) === v) s.selectedIndex = i; }
+  function alternar() { enPausa = !enPausa; el("pausa").textContent = enPausa ? "Seguir" : "Pausa"; }
+  function otra(n) { semilla = Math.max(1, n); nueva(); }
+  el("pausa").addEventListener("click", alternar);
+  el("reiniciar").addEventListener("click", function () { nueva(); });
+  el("vel").addEventListener("change", function () { vel = parseFloat(el("vel").value) || 1; });
+  el("menos").addEventListener("click", function () { otra(semilla - 1); });
+  el("mas").addEventListener("click", function () { otra(semilla + 1); });
+  el("semilla").addEventListener("change", function () { otra(parseInt(el("semilla").value, 10) || 1); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.target && ev.target.tagName === "INPUT" && ev.target.type === "number") return;
+    var lista = [0.5, 1, 2, 4, 8, 16, 32], i = lista.indexOf(vel);
+    if (ev.key === " ") { alternar(); ev.preventDefault(); }
+    else if (ev.key === "ArrowRight") otra(semilla + 1);
+    else if (ev.key === "ArrowLeft") otra(semilla - 1);
+    else if (ev.key === "+" && i < lista.length - 1) ponVel(lista[i + 1]);
+    else if (ev.key === "-" && i > 0) ponVel(lista[i - 1]);
+  });
+
+  ponVel(vel);
+  el("pausa").textContent = enPausa ? "Seguir" : "Pausa";
+  nueva();
+  window.requestAnimationFrame(cuadro);
+})();
+</script>
+</body>
+</html>

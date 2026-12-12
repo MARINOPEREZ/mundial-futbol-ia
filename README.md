@@ -6,6 +6,13 @@ un mundial de fútbol». Cada IA (versión gratis) recibió el mismo mensaje y e
 
 Página para verlo y probar tu propio equipo: https://marinoperez.github.io/mundial-futbol-ia/
 
+## La noche de los espantos (reglas congeladas el 11 de diciembre de 2026)
+
+Otro simulador, para el próximo video: un torneo de escape entre IA contra La Llorona y Juan Machete. Está en la
+carpeta [`espantos/`](espantos/) (léase `espantos/LEEME.md`). Se publica ANTES de abrir el primer chat con las IA: el
+mensaje que recibirán (`espantos/REGLAS.md`), el motor, el torneo de 2.520 noches y la huella de la sal secreta
+(`espantos/HUELLAS.txt`; la sal se publica al terminar el torneo).
+
 ## Tercer mundial: eliminación directa (2 de diciembre de 2026)
 
 Tercer torneo, en la carpeta [`mundial3/`](mundial3/) y en https://marinoperez.github.io/mundial-futbol-ia/mundial3/
