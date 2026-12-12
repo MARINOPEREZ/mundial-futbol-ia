@@ -1,0 +1,781 @@
+[
+ {
+  "variante": "base",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   35709,
+   21850,
+   9690,
+   8980,
+   1617,
+   1263,
+   272
+  ],
+  "salidas": [
+   275,
+   164,
+   75,
+   68,
+   6,
+   8,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 35709,
+  "claude_salidas": 275,
+  "otro": "grok",
+  "otro_puntos": 21850,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1344,
+   "juan": 925
+  }
+ },
+ {
+  "variante": "despertar_6",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "qwen",
+   "chatgpt",
+   "copilot"
+  ],
+  "puntos": [
+   32212,
+   22879,
+   14969,
+   14773,
+   1426,
+   935,
+   809
+  ],
+  "salidas": [
+   247,
+   171,
+   115,
+   110,
+   9,
+   2,
+   6
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 32212,
+  "claude_salidas": 247,
+  "otro": "grok",
+  "otro_puntos": 22879,
+  "bloques_claude_gana": "9/10",
+  "capturas": {
+   "llorona": 1435,
+   "juan": 780
+  }
+ },
+ {
+  "variante": "despertar_18",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "copilot",
+   "qwen",
+   "chatgpt"
+  ],
+  "puntos": [
+   44149,
+   21008,
+   11910,
+   9068,
+   1604,
+   797,
+   750
+  ],
+  "salidas": [
+   332,
+   157,
+   90,
+   70,
+   12,
+   5,
+   0
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 44149,
+  "claude_salidas": 332,
+  "otro": "grok",
+  "otro_puntos": 21008,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1312,
+   "juan": 901
+  }
+ },
+ {
+  "variante": "llaves_3",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   33618,
+   17034,
+   8861,
+   8047,
+   1464,
+   911,
+   264
+  ],
+  "salidas": [
+   263,
+   127,
+   69,
+   62,
+   5,
+   5,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 33618,
+  "claude_salidas": 263,
+  "otro": "grok",
+  "otro_puntos": 17034,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1365,
+   "juan": 957
+  }
+ },
+ {
+  "variante": "llaves_5",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   36833,
+   25655,
+   12496,
+   9026,
+   1624,
+   1352,
+   272
+  ],
+  "salidas": [
+   280,
+   191,
+   94,
+   69,
+   7,
+   9,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 36833,
+  "claude_salidas": 280,
+  "otro": "grok",
+  "otro_puntos": 25655,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1317,
+   "juan": 910
+  }
+ },
+ {
+  "variante": "ruido_correr_menos40",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   41574,
+   20646,
+   12216,
+   5672,
+   5385,
+   3608,
+   713
+  ],
+  "salidas": [
+   312,
+   153,
+   94,
+   44,
+   33,
+   25,
+   5
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 41574,
+  "claude_salidas": 312,
+  "otro": "grok",
+  "otro_puntos": 20646,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1061,
+   "juan": 1100
+  }
+ },
+ {
+  "variante": "ruido_correr_mas40",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "qwen",
+   "chatgpt",
+   "copilot"
+  ],
+  "puntos": [
+   33390,
+   18121,
+   10006,
+   8780,
+   2312,
+   2306,
+   272
+  ],
+  "salidas": [
+   261,
+   136,
+   77,
+   66,
+   16,
+   13,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 33390,
+  "claude_salidas": 261,
+  "otro": "grok",
+  "otro_puntos": 18121,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1426,
+   "juan": 882
+  }
+ },
+ {
+  "variante": "vista_juan_menos30",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "qwen",
+   "chatgpt",
+   "copilot"
+  ],
+  "puntos": [
+   34531,
+   26267,
+   15897,
+   13995,
+   2041,
+   975,
+   818
+  ],
+  "salidas": [
+   267,
+   195,
+   123,
+   105,
+   14,
+   0,
+   6
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 34531,
+  "claude_salidas": 267,
+  "otro": "grok",
+  "otro_puntos": 26267,
+  "bloques_claude_gana": "9/10",
+  "capturas": {
+   "llorona": 1498,
+   "juan": 652
+  }
+ },
+ {
+  "variante": "vista_juan_mas30",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   36220,
+   20650,
+   9131,
+   8543,
+   1323,
+   1057,
+   136
+  ],
+  "salidas": [
+   278,
+   154,
+   69,
+   66,
+   5,
+   7,
+   1
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 36220,
+  "claude_salidas": 278,
+  "otro": "grok",
+  "otro_puntos": 20650,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1340,
+   "juan": 962
+  }
+ },
+ {
+  "variante": "espantos_lentos20",
+  "orden": [
+   "claude",
+   "perplexity",
+   "grok",
+   "gemini",
+   "copilot",
+   "qwen",
+   "chatgpt"
+  ],
+  "puntos": [
+   41805,
+   22021,
+   18373,
+   9432,
+   4735,
+   1433,
+   870
+  ],
+  "salidas": [
+   320,
+   167,
+   137,
+   75,
+   35,
+   8,
+   0
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 41805,
+  "claude_salidas": 320,
+  "otro": "perplexity",
+  "otro_puntos": 22021,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1267,
+   "juan": 843
+  }
+ },
+ {
+  "variante": "espantos_rapidos20",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "copilot",
+   "chatgpt",
+   "qwen"
+  ],
+  "puntos": [
+   32960,
+   14031,
+   10505,
+   7412,
+   3854,
+   883,
+   618
+  ],
+  "salidas": [
+   253,
+   106,
+   81,
+   55,
+   28,
+   3,
+   4
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 32960,
+  "claude_salidas": 253,
+  "otro": "grok",
+  "otro_puntos": 14031,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1385,
+   "juan": 983
+  }
+ },
+ {
+  "variante": "noche_120",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   33289,
+   20041,
+   9381,
+   8897,
+   2020,
+   1267,
+   264
+  ],
+  "salidas": [
+   265,
+   153,
+   76,
+   70,
+   6,
+   8,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 33289,
+  "claude_salidas": 265,
+  "otro": "grok",
+  "otro_puntos": 20041,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1336,
+   "juan": 918
+  }
+ },
+ {
+  "variante": "noche_180",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   36535,
+   22769,
+   10041,
+   9179,
+   1236,
+   1111,
+   276
+  ],
+  "salidas": [
+   274,
+   168,
+   76,
+   68,
+   6,
+   8,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 36535,
+  "claude_salidas": 274,
+  "otro": "grok",
+  "otro_puntos": 22769,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1365,
+   "juan": 940
+  }
+ },
+ {
+  "variante": "llanto_normal",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   21042,
+   20101,
+   10564,
+   8393,
+   3012,
+   1541,
+   544
+  ],
+  "salidas": [
+   157,
+   148,
+   81,
+   63,
+   15,
+   10,
+   4
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 21042,
+  "claude_salidas": 157,
+  "otro": "grok",
+  "otro_puntos": 20101,
+  "bloques_claude_gana": "6/10",
+  "capturas": {
+   "llorona": 1512,
+   "juan": 857
+  }
+ },
+ {
+  "variante": "llanto_mudo",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "chatgpt",
+   "qwen",
+   "copilot"
+  ],
+  "puntos": [
+   28630,
+   23789,
+   10096,
+   9840,
+   1999,
+   1778,
+   660
+  ],
+  "salidas": [
+   226,
+   178,
+   75,
+   75,
+   8,
+   12,
+   5
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 28630,
+  "claude_salidas": 226,
+  "otro": "grok",
+  "otro_puntos": 23789,
+  "bloques_claude_gana": "8/10",
+  "capturas": {
+   "llorona": 1384,
+   "juan": 894
+  }
+ },
+ {
+  "variante": "oido_llorona_ruido_caminar_menos40",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "chatgpt",
+   "copilot",
+   "qwen"
+  ],
+  "puntos": [
+   36424,
+   22890,
+   13378,
+   12068,
+   1527,
+   1080,
+   479
+  ],
+  "salidas": [
+   281,
+   173,
+   103,
+   94,
+   6,
+   8,
+   3
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 36424,
+  "claude_salidas": 281,
+  "otro": "grok",
+  "otro_puntos": 22890,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1248,
+   "juan": 966
+  }
+ },
+ {
+  "variante": "oido_llorona_ruido_caminar_mas40",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "qwen",
+   "chatgpt",
+   "copilot"
+  ],
+  "puntos": [
+   32268,
+   17598,
+   9149,
+   6493,
+   2184,
+   1933,
+   272
+  ],
+  "salidas": [
+   245,
+   130,
+   70,
+   49,
+   15,
+   10,
+   2
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 32268,
+  "claude_salidas": 245,
+  "otro": "grok",
+  "otro_puntos": 17598,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1429,
+   "juan": 930
+  }
+ },
+ {
+  "variante": "aguante_correr_2",
+  "orden": [
+   "claude",
+   "grok",
+   "gemini",
+   "perplexity",
+   "copilot",
+   "chatgpt",
+   "qwen"
+  ],
+  "puntos": [
+   33867,
+   18749,
+   11393,
+   8430,
+   4389,
+   976,
+   476
+  ],
+  "salidas": [
+   264,
+   141,
+   85,
+   64,
+   32,
+   1,
+   3
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 33867,
+  "claude_salidas": 264,
+  "otro": "grok",
+  "otro_puntos": 18749,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1363,
+   "juan": 924
+  }
+ },
+ {
+  "variante": "aguante_correr_4",
+  "orden": [
+   "claude",
+   "grok",
+   "perplexity",
+   "gemini",
+   "copilot",
+   "qwen",
+   "chatgpt"
+  ],
+  "puntos": [
+   33817,
+   23379,
+   15246,
+   11695,
+   5835,
+   3177,
+   1637
+  ],
+  "salidas": [
+   266,
+   174,
+   112,
+   92,
+   42,
+   23,
+   4
+  ],
+  "claude_primero": true,
+  "puesto_claude": 1,
+  "claude": 33817,
+  "claude_salidas": 266,
+  "otro": "grok",
+  "otro_puntos": 23379,
+  "bloques_claude_gana": "10/10",
+  "capturas": {
+   "llorona": 1430,
+   "juan": 708
+  }
+ }
+]

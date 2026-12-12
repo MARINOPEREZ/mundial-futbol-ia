@@ -36,3 +36,9 @@ Jugado el 11 de diciembre de 2026 (23:25–23:47), después de publicar las regl
   entregaron ese día, no a las IA en general: con el mismo mensaje, una IA puede dar un código mucho mejor otro día.
 - El mensaje se pegó igual en todas; el editor de Copilot cambió las líneas en blanco por saltos `<br>` y el de Claude
   lo mostró como texto pegado. El texto era el mismo.
+- Después del torneo probamos si el resultado depende de los números del juego (ensayos de 420 noches con la sal de
+  ensayo, no el torneo oficial; los códigos no se tocaron). Cambiando uno a uno la espera de los espantos, las llaves,
+  el ruido, la vista de Juan, las velocidades, la duración de la noche y el aguante, Claude siguió primera en todos.
+  La excepción es el llanto al revés: si se apaga para todos, Claude sigue primera pero su ventaja sobre Grok baja a
+  la tercera parte (4.841 puntos en 420 noches, cerca del margen de empate). Esa regla la escribimos con Claude Code y
+  Claude es la que más pierde sin ella. Las cifras están en `sensibilidad/tabla.json`.
