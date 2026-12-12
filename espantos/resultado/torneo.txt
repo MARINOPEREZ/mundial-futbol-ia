@@ -1,0 +1,26 @@
+LA NOCHE DE LOS ESPANTOS · torneo OFICIAL · motor torneo-2 · Node 24.16.0 · 2520 noches (1 a 2520) · huella de la sal 1796bf1dec7343bdc2faaa253205a7c01a7821c40ccc0d291b11e5b57df624e8
+  chatgpt        chatgpt_m1.js · sha256 5ca8c6b52ab3d59d… · 
+  claude         claude_m1.js · sha256 c24f93f62dcd0e52… · 
+  copilot        copilot_m1.js · sha256 a7ca4f190a72631a… · 
+  gemini         gemini_m1.js · sha256 7528f52bd4cb0561… · 
+  grok           grok_m1.js · sha256 881ce81edaf3ed47… · 
+  perplexity     perplexity_m1.js · sha256 d08e77a5943eadeb… · 
+  qwen           qwen_m1.js · sha256 dbb7a4066b6f4943… · 
+  primera pasada: 2520 noches en 657 s con 5 hilos
+  segunda pasada: 2520 noches en 625 s con 5 hilos
+  REPETIBLE: las 2520 noches salieron idénticas en las dos pasadas
+
+Puesto  Participante       Puntos  por noche  Salió   Amaneció libre  Atrapado (Llorona / Juan)  Turnos fallidos
+   1    claude            214.703      85.2   1662         7             851 (361 / 490)   0 de 1514630
+   2    grok              119.490      47.4    900         0            1620 (701 / 919)   0 de 1424400
+   3    perplexity         65.215      25.9    491         0            2029 (1410 / 619)   0 de 1053169
+   4    gemini             53.879      21.4    421         0            2099 (820 / 1279)   0 de 1206785
+   5    chatgpt            10.629       4.2     50       289            2181 (1440 / 741)   0 de 1868437
+   6    qwen                7.387       2.9     48        75            2397 (1686 / 711)   0 de 1168381
+   7    copilot             2.163       0.9     16         0            2504 (1587 / 917)   0 de 1010052
+
+Capturas de La Llorona 8005 (58.5 %) · de Juan Machete 5676 (41.5 %)
+CAMPEÓN: claude, con 95.213 puntos sobre grok (más que el margen de empate técnico, 9.200).
+Diferencias mayores que la vara de la tabla (13.700 puntos; solo estas permiten decir que una jugó mejor que otra): claude > grok · claude > perplexity · claude > gemini · claude > chatgpt · claude > qwen · claude > copilot · grok > perplexity · grok > gemini · grok > chatgpt · grok > qwen · grok > copilot · perplexity > chatgpt · perplexity > qwen · perplexity > copilot · gemini > chatgpt · gemini > qwen · gemini > copilot.
+Huella del torneo (sha256 de las huellas de las 2520 noches): 868fbe012716aa056fa810e057b74e5681c2f7feb647d2ad21cf6ddf6ab8d588
+Tiempo total: 1282 s

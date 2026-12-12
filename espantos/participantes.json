@@ -1,0 +1,37 @@
+[
+ {
+  "id": "chatgpt",
+  "nombre": "Brumario (ChatGPT)",
+  "archivo": "codigos/chatgpt_m1.js"
+ },
+ {
+  "id": "claude",
+  "nombre": "Pasito Lento (Claude)",
+  "archivo": "codigos/claude_m1.js"
+ },
+ {
+  "id": "copilot",
+  "nombre": "Brumel (Copilot)",
+  "archivo": "codigos/copilot_m1.js"
+ },
+ {
+  "id": "gemini",
+  "nombre": "Bruma Cuervo (Gemini)",
+  "archivo": "codigos/gemini_m1.js"
+ },
+ {
+  "id": "grok",
+  "nombre": "Sombra Gris (Grok)",
+  "archivo": "codigos/grok_m1.js"
+ },
+ {
+  "id": "perplexity",
+  "nombre": "Farol Ceniza (Perplexity)",
+  "archivo": "codigos/perplexity_m1.js"
+ },
+ {
+  "id": "qwen",
+  "nombre": "Varel (Qwen)",
+  "archivo": "codigos/qwen_m1.js"
+ }
+]

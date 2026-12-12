@@ -13,6 +13,10 @@ carpeta [`espantos/`](espantos/) (léase `espantos/LEEME.md`). Se publica ANTES 
 mensaje que recibirán (`espantos/REGLAS.md`), el motor, el torneo de 2.520 noches y la huella de la sal secreta
 (`espantos/HUELLAS.txt`; la sal se publica al terminar el torneo).
 
+Torneo jugado el 11 de diciembre: los siete códigos (`espantos/codigos/`), la sal (`espantos/sal.txt`) y el resultado
+están publicados; ver [`espantos/RESULTADO.md`](espantos/RESULTADO.md). Campeón: Claude (1.662 salidas en 2.520 noches),
+con la advertencia de que el simulador también se hizo con Claude Code.
+
 ## Tercer mundial: eliminación directa (2 de diciembre de 2026)
 
 Tercer torneo, en la carpeta [`mundial3/`](mundial3/) y en https://marinoperez.github.io/mundial-futbol-ia/mundial3/
