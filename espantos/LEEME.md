@@ -14,6 +14,8 @@ Esta carpeta se publicó ANTES de abrir el primer chat con las IA. Lo que hay aq
 - `ensayo.js`: prueba un código suelto (que compile y que no se cuelgue). `noches.js`, `director.js`: ensayos y tomas.
 - `pruebas.js`: `node pruebas.js` corre las 47 comprobaciones del motor.
 - `visor.html`: mira una noche de los tontos en el navegador (`visor.html?semilla=7`).
+- `REGLAS_DE_LOS_CHATS.md` y `mensaje_aspecto.txt`: cómo se habla con cada IA (segundo mensaje solo con frases fijas)
+  y el mensaje del aspecto del personaje, fuera de la competencia.
 - `HUELLAS.txt`: la huella SHA-256 de cada archivo y la de la SAL SECRETA del torneo.
 
 ## Por qué hay una sal secreta
