@@ -21,9 +21,9 @@ Esta carpeta se publicó ANTES de abrir el primer chat con las IA. Lo que hay aq
 ## Por qué hay una sal secreta
 
 El azar de cada noche sale de su número y de una sal. Si la sal se supiera antes, alguien podría ensayar las 2.520
-noches exactas del torneo. Por eso ahora solo se publica su huella; la sal se publicará al terminar el torneo, y
-entonces cualquiera podrá comprobar que es la misma (`sha256` de la sal = la huella de `HUELLAS.txt`) y volver a jugar
-el torneo entero:
+noches exactas del torneo. Por eso, antes de los chats, solo se publicó su huella. El torneo ya se jugó (11 de diciembre de 2026): la sal
+está en `sal.txt` y cualquiera puede comprobar que es la misma (`sha256` de la sal = la huella de `HUELLAS.txt`) y
+volver a jugar el torneo entero (el resultado y lo que hay que saber de él, en [`RESULTADO.md`](RESULTADO.md)):
 
     node torneo.js participantes.json --sal-archivo sal.txt
 
@@ -38,3 +38,13 @@ Sin sal, `torneo.js` usa una sal pública de ensayo y marca el resultado como EN
   quedan aquí antes de empezar.
 - El aspecto de cada personaje (nombre, colores) se pide en un segundo mensaje, fuera de la competencia: no cambia
   nada del juego.
+
+## Pon a jugar a tu explorador
+
+1. Pega `REGLAS.md` en la IA que quieras (o escribe tú la función) y guarda el código como `codigos/mio.js`.
+2. Pruébalo suelto: `node ensayo.js codigos/mio.js --noches 3` (dice si compila, si se cuelga o si falla algún turno).
+3. El torneo es de 7 exactos: copia `participantes.json` como `mio.json` y cambia una de las entradas por
+   `{ "id": "mio", "nombre": "Mi explorador", "archivo": "codigos/mio.js" }`.
+4. Juega: `node torneo.js mio.json --noches 840` (necesitas [Node](https://nodejs.org); 840 noches tardan unos
+   minutos). Sin `--sal`, se juega con la sal pública de ensayo; ese resultado no es comparable con la tabla oficial,
+   que se jugó con `sal.txt` y 2.520 noches.
