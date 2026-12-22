@@ -1,0 +1,25 @@
+TORNEO RELÁMPAGO 3+0 · huella 3d87d122ba721438 · reglas e6d573caf382897b
+
+LIGA (56 partidas)
+  #  Jugador        Pts    G  T  P    S-B
+  1  Claude           14  14  0  0   84.00
+  2  Copilot        11.5  11  1  2   57.75
+  3  Gemini          8.5   8  1  5   34.00
+  4  Perplexity        7   6  2  6   26.00
+  5  ChatGPT         6.5   5  3  6   29.75
+  6  Qwen              5   4  2  8   13.50
+  7  El Azar         3.5   3  1 10   10.00
+  8  Grok              0   0  0 14    0.00
+
+FINAL
+  Defensa Siciliana  Claude       1-0      Copilot      jaque mate
+  Defensa Siciliana  Copilot      0-1      Claude       jaque mate
+  Gambito de Dama    Claude       1-0      Copilot      jaque mate
+  Gambito de Dama    Copilot      0-1      Claude       jaque mate
+
+CAMPEÓN: Claude
+
+MOTIVOS DE FIN (liga)
+   37  jaque mate
+   14  se le cayó la bandera a X
+    5  triple repetición

@@ -1,0 +1,12 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Qwen (QwenChess)"]
+[Black "Grok (GrokBlitz)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "se le cayó la bandera a las negras"]
+
+1. Nc3 {[%clk 0:02:54]} 1-0

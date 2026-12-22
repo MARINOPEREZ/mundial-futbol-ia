@@ -1,0 +1,37 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Qwen (QwenChess)"]
+[Black "Perplexity (Alfil Implacable)"]
+[Opening "Posición inicial"]
+[Result "0-1"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. Nc3 {[%clk 0:02:54]} d5 {[%clk 0:02:59]} 2. Rb1 {[%clk 0:02:49]} d4 {[%clk 0:02:58]}
+3. Nb5 {[%clk 0:02:44]} a6 {[%clk 0:02:56]} 4. Nxd4 {[%clk 0:02:38]}
+Qxd4 {[%clk 0:02:55]} 5. Nf3 {[%clk 0:02:33]} Qc4 {[%clk 0:02:54]}
+6. Ra1 {[%clk 0:02:28]} b5 {[%clk 0:02:53]} 7. Rg1 {[%clk 0:02:24]} c5 {[%clk 0:02:52]}
+8. Rh1 {[%clk 0:02:19]} f5 {[%clk 0:02:50]} 9. b3 {[%clk 0:02:15]} Qd5 {[%clk 0:02:49]}
+10. Bb2 {[%clk 0:02:11]} h5 {[%clk 0:02:48]} 11. Be5 {[%clk 0:02:07]} b4 {[%clk 0:02:47]}
+12. Rb1 {[%clk 0:02:03]} a5 {[%clk 0:02:46]} 13. Rb2 {[%clk 0:02:00]} e6 {[%clk 0:02:44]}
+14. Qc1 {[%clk 0:01:56]} a4 {[%clk 0:02:43]} 15. bxa4 {[%clk 0:01:53]}
+Nc6 {[%clk 0:02:42]} 16. c4 {[%clk 0:01:49]} bxc3 {[%clk 0:02:41]}
+17. Qxc3 {[%clk 0:01:45]} Nxe5 {[%clk 0:02:40]} 18. Nxe5 {[%clk 0:01:42]}
+Rxa4 {[%clk 0:02:38]} 19. Rb8 {[%clk 0:01:38]} Ne7 {[%clk 0:02:37]}
+20. a3 {[%clk 0:01:36]} g5 {[%clk 0:02:36]} 21. Qb3 {[%clk 0:01:32]}
+Qxb3 {[%clk 0:02:35]} 22. Rxb3 {[%clk 0:01:30]} c4 {[%clk 0:02:34]}
+23. Rb4 {[%clk 0:01:27]} Rxb4 {[%clk 0:02:32]} 24. axb4 {[%clk 0:01:24]}
+Nd5 {[%clk 0:02:31]} 25. Kd1 {[%clk 0:01:22]} f4 {[%clk 0:02:30]}
+26. Nxc4 {[%clk 0:01:19]} Bxb4 {[%clk 0:02:29]} 27. Ke1 {[%clk 0:01:17]}
+g4 {[%clk 0:02:28]} 28. Kd1 {[%clk 0:01:15]} h4 {[%clk 0:02:27]} 29. Ke1 {[%clk 0:01:13]}
+Nf6 {[%clk 0:02:26]} 30. Kd1 {[%clk 0:01:10]} Ne4 {[%clk 0:02:25]}
+31. Kc2 {[%clk 0:01:08]} Nxf2 {[%clk 0:02:24]} 32. Rg1 {[%clk 0:01:06]}
+Bc5 {[%clk 0:02:23]} 33. Kb3 {[%clk 0:01:03]} Ne4 {[%clk 0:02:22]}
+34. Rh1 {[%clk 0:01:02]} Rh5 {[%clk 0:02:21]} 35. d3 {[%clk 0:01:00]}
+Nf2 {[%clk 0:02:19]} 36. Rg1 {[%clk 0:00:57]} Nxd3 {[%clk 0:02:18]}
+37. Rh1 {[%clk 0:00:56]} Nc1+ {[%clk 0:02:17]} 38. Ka4 {[%clk 0:00:54]}
+Bd7+ {[%clk 0:02:16]} 39. Ka5 {[%clk 0:00:54]} Bd4+ {[%clk 0:02:15]}
+40. Kb4 {[%clk 0:00:52]} Rb5+ {[%clk 0:02:14]} 41. Ka3 {[%clk 0:00:50]}
+Rb3# {[%clk 0:02:14]} 0-1

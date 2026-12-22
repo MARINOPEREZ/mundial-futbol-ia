@@ -1,0 +1,25 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "13"]
+[White "ChatGPT (ALPHA-NOVA)"]
+[Black "Claude (Gambito de Nodos)"]
+[Opening "Posición inicial"]
+[Result "0-1"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. Nc3 {[%clk 0:02:59]} Nc6 {[%clk 0:02:57]} 2. Nf3 {[%clk 0:02:58]} Nf6 {[%clk 0:02:54]}
+3. a4 {[%clk 0:02:57]} e5 {[%clk 0:02:48]} 4. d4 {[%clk 0:02:56]} e4 {[%clk 0:02:45]}
+5. d5 {[%clk 0:02:55]} exf3 {[%clk 0:02:41]} 6. dxc6 {[%clk 0:02:54]}
+fxg2 {[%clk 0:02:38]} 7. Bxg2 {[%clk 0:02:52]} dxc6 {[%clk 0:02:35]}
+8. f4 {[%clk 0:02:51]} Bd6 {[%clk 0:02:32]} 9. Qd4 {[%clk 0:02:50]} O-O {[%clk 0:02:28]}
+10. b4 {[%clk 0:02:49]} a5 {[%clk 0:02:24]} 11. bxa5 {[%clk 0:02:47]} c5 {[%clk 0:02:21]}
+12. Qd3 {[%clk 0:02:46]} Rxa5 {[%clk 0:02:18]} 13. Qc4 {[%clk 0:02:45]}
+Be6 {[%clk 0:02:15]} 14. Bd5 {[%clk 0:02:44]} Nxd5 {[%clk 0:02:12]}
+15. Nxd5 {[%clk 0:02:42]} c6 {[%clk 0:02:10]} 16. Bd2 {[%clk 0:02:41]}
+Bxd5 {[%clk 0:02:04]} 17. Bxa5 {[%clk 0:02:40]} Qxa5+ {[%clk 0:01:59]}
+18. c3 {[%clk 0:02:39]} Bxc4 {[%clk 0:01:57]} 19. e4 {[%clk 0:02:38]}
+Qxc3+ {[%clk 0:01:54]} 20. Kf2 {[%clk 0:02:37]} Qd2+ {[%clk 0:01:52]}
+21. Kg1 {[%clk 0:02:35]} Bxf4 {[%clk 0:01:49]} 22. h4 {[%clk 0:02:34]}
+Be3# {[%clk 0:01:48]} 0-1

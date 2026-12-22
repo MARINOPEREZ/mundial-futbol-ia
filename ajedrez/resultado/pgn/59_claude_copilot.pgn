@@ -1,0 +1,32 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "Final 3"]
+[White "Claude (Gambito de Nodos)"]
+[Black "Copilot (CAISSA-TACTICA)"]
+[Opening "Gambito de Dama"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. d4 {[%clk 0:03:00]} d5 {[%clk 0:03:00]} 2. c4 {[%clk 0:03:00]} e6 {[%clk 0:03:00]}
+3. Nc3 {[%clk 0:03:00]} Nf6 {[%clk 0:03:00]} 4. Bg5 {[%clk 0:03:00]}
+dxc4 {[%clk 0:02:58]} 5. e4 {[%clk 0:02:55]} Nc6 {[%clk 0:02:56]} 6. Nf3 {[%clk 0:02:51]}
+Na5 {[%clk 0:02:55]} 7. Qa4+ {[%clk 0:02:45]} c6 {[%clk 0:02:53]} 8. e5 {[%clk 0:02:40]}
+Qb6 {[%clk 0:02:51]} 9. exf6 {[%clk 0:02:36]} Qxb2 {[%clk 0:02:49]}
+10. Rc1 {[%clk 0:02:33]} gxf6 {[%clk 0:02:48]} 11. Rc2 {[%clk 0:02:30]}
+Qa1+ {[%clk 0:02:46]} 12. Bc1 {[%clk 0:02:24]} Bh6 {[%clk 0:02:45]}
+13. Nd2 {[%clk 0:02:18]} Bxd2+ {[%clk 0:02:43]} 14. Kxd2 {[%clk 0:02:16]}
+b6 {[%clk 0:02:42]} 15. Bb2 {[%clk 0:02:12]} b5 {[%clk 0:02:40]}
+16. Qxa5 {[%clk 0:02:09]} Qxb2 {[%clk 0:02:39]} 17. Rxb2 {[%clk 0:02:07]}
+e5 {[%clk 0:02:37]} 18. Qc7 {[%clk 0:02:05]} O-O {[%clk 0:02:36]}
+19. Qxc6 {[%clk 0:02:01]} Be6 {[%clk 0:02:35]} 20. d5 {[%clk 0:01:58]}
+Bxd5 {[%clk 0:02:34]} 21. Nxd5 {[%clk 0:01:55]} a6 {[%clk 0:02:31]}
+22. a4 {[%clk 0:01:52]} Rfc8 {[%clk 0:02:29]} 23. Ne7+ {[%clk 0:01:50]}
+Kg7 {[%clk 0:02:27]} 24. Nxc8 {[%clk 0:01:48]} Rxc8 {[%clk 0:02:25]}
+25. Qxc8 {[%clk 0:01:45]} bxa4 {[%clk 0:02:23]} 26. Qxa6 {[%clk 0:01:41]}
+a3 {[%clk 0:02:21]} 27. Qxa3 {[%clk 0:01:38]} c3+ {[%clk 0:02:19]}
+28. Qxc3 {[%clk 0:01:34]} e4 {[%clk 0:02:17]} 29. Ke3 {[%clk 0:01:29]}
+h5 {[%clk 0:02:15]} 30. Rb6 {[%clk 0:01:24]} Kf8 {[%clk 0:02:14]}
+31. Qxf6 {[%clk 0:01:20]} Ke8 {[%clk 0:02:12]} 32. Rb7 {[%clk 0:01:18]}
+h4 {[%clk 0:02:11]} 33. Qh8# {[%clk 0:01:18]} 1-0

@@ -1,0 +1,41 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "Final 2"]
+[White "Copilot (CAISSA-TACTICA)"]
+[Black "Claude (Gambito de Nodos)"]
+[Opening "Defensa Siciliana"]
+[Result "0-1"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. e4 {[%clk 0:03:00]} c5 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:03:00]} Nc6 {[%clk 0:03:00]}
+3. d4 {[%clk 0:03:00]} cxd4 {[%clk 0:03:00]} 4. Nxd4 {[%clk 0:02:58]}
+Nf6 {[%clk 0:03:00]} 5. Nc3 {[%clk 0:02:56]} e5 {[%clk 0:03:00]} 6. Nxc6 {[%clk 0:02:54]}
+bxc6 {[%clk 0:02:54]} 7. Be3 {[%clk 0:02:53]} d5 {[%clk 0:02:50]} 8. Bd3 {[%clk 0:02:51]}
+d4 {[%clk 0:02:45]} 9. Bc4 {[%clk 0:02:50]} Bb4 {[%clk 0:02:42]}
+10. Bxd4 {[%clk 0:02:49]} exd4 {[%clk 0:02:34]} 11. Bxf7+ {[%clk 0:02:47]}
+Kxf7 {[%clk 0:02:31]} 12. Qf3 {[%clk 0:02:45]} dxc3 {[%clk 0:02:29]}
+13. bxc3 {[%clk 0:02:43]} Qd4 {[%clk 0:02:25]} 14. O-O {[%clk 0:02:42]}
+Qxc3 {[%clk 0:02:22]} 15. Qxc3 {[%clk 0:02:40]} Bxc3 {[%clk 0:02:19]}
+16. Rae1 {[%clk 0:02:38]} Ba6 {[%clk 0:02:12]} 17. Re3 {[%clk 0:02:37]}
+Bd4 {[%clk 0:02:07]} 18. Rfe1 {[%clk 0:02:35]} Bxe3 {[%clk 0:02:04]}
+19. Rxe3 {[%clk 0:02:33]} Rhd8 {[%clk 0:02:01]} 20. f4 {[%clk 0:02:31]}
+Rd1+ {[%clk 0:01:57]} 21. Kf2 {[%clk 0:02:29]} Ng4+ {[%clk 0:01:51]}
+22. Kf3 {[%clk 0:02:26]} Nxh2+ {[%clk 0:01:46]} 23. Kg3 {[%clk 0:02:23]}
+Nf1+ {[%clk 0:01:43]} 24. Kf3 {[%clk 0:02:21]} Nxe3 {[%clk 0:01:39]}
+25. Kxe3 {[%clk 0:02:20]} Rc1 {[%clk 0:01:34]} 26. Kd2 {[%clk 0:02:19]}
+Rg1 {[%clk 0:01:32]} 27. g4 {[%clk 0:02:17]} Rxg4 {[%clk 0:01:28]}
+28. Ke3 {[%clk 0:02:16]} Rg3+ {[%clk 0:01:25]} 29. Kd4 {[%clk 0:02:14]}
+Rd8+ {[%clk 0:01:21]} 30. Ke5 {[%clk 0:02:11]} Rc3 {[%clk 0:01:18]}
+31. f5 {[%clk 0:02:09]} c5 {[%clk 0:01:15]} 32. Kf4 {[%clk 0:02:08]}
+Rxc2 {[%clk 0:01:12]} 33. a4 {[%clk 0:02:06]} Ra2 {[%clk 0:01:08]}
+34. e5 {[%clk 0:02:04]} Rxa4+ {[%clk 0:01:06]} 35. Kf3 {[%clk 0:02:01]}
+Bd3 {[%clk 0:01:01]} 36. e6+ {[%clk 0:01:59]} Kf6 {[%clk 0:00:59]}
+37. Ke3 {[%clk 0:01:58]} Re4+ {[%clk 0:00:56]} 38. Kf3 {[%clk 0:01:57]}
+Kxf5 {[%clk 0:00:53]} 39. e7 {[%clk 0:01:56]} Rxe7 {[%clk 0:00:51]}
+40. Kg3 {[%clk 0:01:56]} c4 {[%clk 0:00:50]} 41. Kf3 {[%clk 0:01:55]} c3 {[%clk 0:00:49]}
+42. Kg3 {[%clk 0:01:54]} Re2 {[%clk 0:00:45]} 43. Kf3 {[%clk 0:01:53]}
+c2 {[%clk 0:00:43]} 44. Kg3 {[%clk 0:01:53]} c1=Q {[%clk 0:00:39]}
+45. Kh4 {[%clk 0:01:52]} Qf4+ {[%clk 0:00:38]} 46. Kh5 {[%clk 0:01:50]}
+Rh2# {[%clk 0:00:38]} 0-1

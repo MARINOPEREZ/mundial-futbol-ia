@@ -1,0 +1,30 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Qwen (QwenChess)"]
+[Black "ChatGPT (ALPHA-NOVA)"]
+[Opening "Posición inicial"]
+[Result "1/2-1/2"]
+[TimeControl "180"]
+[Termination "triple repetición"]
+
+1. Nc3 {[%clk 0:02:54]} Na6 {[%clk 0:02:59]} 2. Nf3 {[%clk 0:02:49]} Nb8 {[%clk 0:02:58]}
+3. Rb1 {[%clk 0:02:44]} Na6 {[%clk 0:02:57]} 4. Nd5 {[%clk 0:02:39]} Nb8 {[%clk 0:02:57]}
+5. Ra1 {[%clk 0:02:34]} Na6 {[%clk 0:02:56]} 6. Ne5 {[%clk 0:02:28]} Nb8 {[%clk 0:02:55]}
+7. Rb1 {[%clk 0:02:24]} Na6 {[%clk 0:02:54]} 8. Ra1 {[%clk 0:02:17]} Nb8 {[%clk 0:02:53]}
+9. Rb1 {[%clk 0:02:13]} Na6 {[%clk 0:02:52]} 10. Rg1 {[%clk 0:01:58]}
+Nb8 {[%clk 0:02:52]} 11. Ra1 {[%clk 0:01:51]} Na6 {[%clk 0:02:51]}
+12. Rb1 {[%clk 0:01:48]} Nb8 {[%clk 0:02:50]} 13. Ra1 {[%clk 0:01:41]}
+Na6 {[%clk 0:02:49]} 14. Rh1 {[%clk 0:01:35]} Nb8 {[%clk 0:02:48]}
+15. Rb1 {[%clk 0:01:31]} Na6 {[%clk 0:02:47]} 16. Ra1 {[%clk 0:01:26]}
+Nb8 {[%clk 0:02:47]} 17. Rb1 {[%clk 0:01:22]} Na6 {[%clk 0:02:46]}
+18. a3 {[%clk 0:01:18]} Nb8 {[%clk 0:02:45]} 19. Ra1 {[%clk 0:01:14]}
+Na6 {[%clk 0:02:44]} 20. Ra2 {[%clk 0:01:10]} Nb8 {[%clk 0:02:43]}
+21. Rg1 {[%clk 0:01:08]} Na6 {[%clk 0:02:42]} 22. Rh1 {[%clk 0:01:05]}
+Nb8 {[%clk 0:02:42]} 23. Rg1 {[%clk 0:01:03]} Na6 {[%clk 0:02:41]}
+24. Ra1 {[%clk 0:01:01]} Nb8 {[%clk 0:02:40]} 25. Rb1 {[%clk 0:00:58]}
+Na6 {[%clk 0:02:39]} 26. Ra1 {[%clk 0:00:50]} Nb8 {[%clk 0:02:38]}
+27. Rb1 {[%clk 0:00:47]} Na6 {[%clk 0:02:37]} 28. Rh1 {[%clk 0:00:40]}
+Nb8 {[%clk 0:02:37]} 29. Ra1 {[%clk 0:00:36]} Na6 {[%clk 0:02:36]}
+30. Ra2 {[%clk 0:00:35]} 1/2-1/2

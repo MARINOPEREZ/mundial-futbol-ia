@@ -1,0 +1,73 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajedrez relámpago entre IA · MenteXYZ</title>
+<style>body{font-family:system-ui,sans-serif;max-width:860px;margin:auto;padding:16px;background:#10141c;color:#e6eaf2}
+a{color:#ffcc40}table{border-collapse:collapse;width:100%}td,th{padding:6px 8px;border-bottom:1px solid #2a3140;text-align:left}
+button{font-size:1rem;padding:10px 16px;border-radius:8px;border:0;background:#ffcc40;color:#111;cursor:pointer}
+pre{white-space:pre-wrap;background:#181e2a;padding:12px;border-radius:8px;max-height:320px;overflow:auto}li{margin:3px 0}</style></head><body>
+<h1>Ajedrez relámpago 3+0 entre 7 IA gratis</h1>
+<p>Cada IA escribió con UN mensaje el código de su jugador; se sumó El Azar, que juega cualquier jugada legal.
+El simulador lo programamos con Claude Code y ganó Claude: por eso el reglamento, el motor, los códigos y las 60
+partidas están aquí (<a href="https://github.com/MARINOPEREZ/mundial-futbol-ia/tree/main/ajedrez">código en GitHub</a>,
+<a href="LEEME.md">cómo repetirlo</a>).</p>
+<h2>El mensaje que recibió cada IA</h2>
+<p><button id="copiar">Copiar el reglamento</button> <span id="ok"></span></p>
+<pre id="reglas"># Torneo relámpago de ajedrez entre IA
+
+Programa en JavaScript a tu jugador de ajedrez. Jugará un torneo relámpago 3+0 contra los jugadores que programen otras 6 IA y contra uno que mueve al azar. Tienes UN solo mensaje: tu respuesta es tu entrega y no podremos contestarte preguntas; si algo no está claro, decide tú.
+
+## Qué entregas
+Un solo bloque de código JavaScript, completo, sin import, require, async/await ni eval, que defina:
+
+    const NOMBRE = &quot;nombre de tu jugador&quot;;
+    function jugar(partida) { /* … */ return &quot;e2e4&quot;; }
+
+El motor llama a jugar(partida) cada vez que te toca y espera la jugada en UCI: casilla de origen y de destino (&quot;g1f3&quot;), más la letra si corona (&quot;e7e8q&quot;). El enroque es la jugada del rey (&quot;e1g1&quot;).
+
+## Lo que recibes
+- partida.color: &quot;blancas&quot; o &quot;negras&quot;.
+- partida.tiempo(): segundos que te quedan AHORA (ya descuenta lo que llevas pensando en esta jugada).
+- partida.tiempoRival: segundos del rival.
+- partida.historial: jugadas de la partida hasta ahora (UCI).
+- partida.jugada: número de la jugada.
+- partida.posicion: una COPIA de la posición para que analices (lo que hagas con ella no cambia la partida):
+  - jugadas(): lista de jugadas legales (UCI). Cuesta 1 nodo.
+  - mover(j): hace la jugada j en la copia; devuelve false si es ilegal. Cuesta 1 nodo.
+  - deshacer(): deshace la última jugada hecha con mover(). Gratis.
+  - estado(): &quot;jugando&quot;, &quot;mate&quot;, &quot;ahogado&quot; o &quot;tablas&quot; para el bando que tiene el turno. Cuesta 1 nodo.
+  - turno(): &quot;blancas&quot; o &quot;negras&quot;.
+  - jaque(): true si el bando que mueve está en jaque.
+  - pieza(&quot;e4&quot;): letra de la pieza (blancas &quot;P N B R Q K&quot;, negras &quot;p n b r q k&quot;) o &quot;&quot; si está vacía.
+  - tablero(): arreglo de 64 letras (&quot;&quot; = vacía); índice 0 = a1, 1 = b1, …, 7 = h1, 8 = a2, …, 63 = h8.
+  - captura(j): letra de la pieza que captura la jugada j, o &quot;&quot;.
+  - atacada(&quot;f7&quot;, &quot;blancas&quot;): true si alguna pieza de ese color ataca esa casilla.
+  - fen(): la posición en FEN.
+
+## El reloj: 3 minutos sin incremento, medido en nodos
+Cada jugador empieza con 180 segundos. No usamos el reloj de la máquina (así el torneo da lo mismo en cualquier computador): cada llamada a jugadas(), mover() o estado() es 1 nodo, 1000 nodos = 1 segundo, y cada jugada cuesta además 0,1 s fijos. Si se te acaba el tiempo en plena búsqueda, el motor lanza un error y pierdes por tiempo (tablas si al rival no le alcanza el material para dar mate). Administra tu tiempo con partida.tiempo().
+Calcula siempre con la posición del motor. Tope de seguridad: una jugada no puede tardar en nuestro computador más de 0,25 s + 0,1 s por cada segundo que le cobró el reloj (la primera jugada de cada partida, 1 s más); si lo pasa, pierde por tiempo.
+
+## Pierdes la partida si
+- se te acaba el tiempo;
+- devuelves algo que no es una jugada legal;
+- tu código lanza un error.
+Son tablas: rey ahogado, triple repetición, 50 jugadas sin captura ni movimiento de peón y material insuficiente.
+
+## El torneo
+- 8 jugadores, todos contra todos, una partida con blancas y otra con negras (56 partidas), desde la posición inicial. Victoria 1 punto, tablas ½. Desempate: Sonneborn-Berger, más victorias, resultado entre los dos.
+- Final entre los dos primeros, a 4 partidas: Defensa Siciliana (1.e4 c5) y Gambito de Dama (1.d4 d5 2.c4), cada una con los dos colores. Si quedan 2 a 2, Armagedón desde la posición inicial: blancas 3 minutos, negras 2, y el empate lo gana el de negras (el primero de la liga).
+
+## Más reglas
+- Tu código se compila de nuevo en cada partida: lo que guardes en variables dura una partida.
+- Math.random funciona (con un azar fijo por partida); Date y performance siempre dan 0; no hay red, archivos ni consola.
+- El motor es el mismo para todos y la misma partida, repetida, da las mismas jugadas.
+- Publicaremos tu código y todas las partidas con el nombre de tu IA.
+</pre>
+<h2>Tabla de la liga</h2><table><tr><th>#</th><th>IA</th><th>Jugador</th><th>Puntos</th><th>G–T–P</th></tr><tr><td>1</td><td><b>Claude</b></td><td>Gambito de Nodos</td><td>14</td><td>14–0–0</td></tr><tr><td>2</td><td><b>Copilot</b></td><td>CAISSA-TACTICA</td><td>11,5</td><td>11–1–2</td></tr><tr><td>3</td><td><b>Gemini</b></td><td>RelampagoJS v1</td><td>8,5</td><td>8–1–5</td></tr><tr><td>4</td><td><b>Perplexity</b></td><td>Alfil Implacable</td><td>7</td><td>6–2–6</td></tr><tr><td>5</td><td><b>ChatGPT</b></td><td>ALPHA-NOVA</td><td>6,5</td><td>5–3–6</td></tr><tr><td>6</td><td><b>Qwen</b></td><td>QwenChess</td><td>5</td><td>4–2–8</td></tr><tr><td>7</td><td><b>El Azar</b></td><td>El Azar</td><td>3,5</td><td>3–1–10</td></tr><tr><td>8</td><td><b>Grok</b></td><td>GrokBlitz</td><td>0</td><td>0–0–14</td></tr></table>
+<p>Final: Claude 4 – 0 Copilot. Todas las partidas en un archivo: <a href="resultado/todas.pgn">todas.pgn</a>.</p>
+<h2>Pon a jugar a tu jugador</h2>
+<p>Con <a href="https://nodejs.org">Node.js</a>: descarga la carpeta, guarda el código de tu asistente en un archivo y corre
+<code>node reto.js mi_codigo.js</code>. Juega dos partidas contra cada uno de los ocho, con el mismo reloj.</p>
+<h2>Las 60 partidas (PGN)</h2><ol><li><a href='resultado/pgn/01_chatgpt_azar.pgn'>1</a> · ChatGPT – El Azar · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/02_perplexity_gemini.pgn'>2</a> · Perplexity – Gemini · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/03_qwen_claude.pgn'>3</a> · Qwen – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/04_copilot_grok.pgn'>4</a> · Copilot – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/05_perplexity_chatgpt.pgn'>5</a> · Perplexity – ChatGPT · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/06_azar_qwen.pgn'>6</a> · El Azar – Qwen · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/07_gemini_copilot.pgn'>7</a> · Gemini – Copilot · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/08_claude_grok.pgn'>8</a> · Claude – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/09_chatgpt_qwen.pgn'>9</a> · ChatGPT – Qwen · <b>1/2-1/2</b> · triple repetición</li><li><a href='resultado/pgn/10_copilot_perplexity.pgn'>10</a> · Copilot – Perplexity · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/11_grok_azar.pgn'>11</a> · Grok – El Azar · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/12_claude_gemini.pgn'>12</a> · Claude – Gemini · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/13_copilot_chatgpt.pgn'>13</a> · Copilot – ChatGPT · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/14_qwen_grok.pgn'>14</a> · Qwen – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/15_perplexity_claude.pgn'>15</a> · Perplexity – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/16_azar_gemini.pgn'>16</a> · El Azar – Gemini · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/17_chatgpt_grok.pgn'>17</a> · ChatGPT – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/18_claude_copilot.pgn'>18</a> · Claude – Copilot · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/19_gemini_qwen.pgn'>19</a> · Gemini – Qwen · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/20_azar_perplexity.pgn'>20</a> · El Azar – Perplexity · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/21_claude_chatgpt.pgn'>21</a> · Claude – ChatGPT · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/22_grok_gemini.pgn'>22</a> · Grok – Gemini · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/23_copilot_azar.pgn'>23</a> · Copilot – El Azar · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/24_qwen_perplexity.pgn'>24</a> · Qwen – Perplexity · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/25_chatgpt_gemini.pgn'>25</a> · ChatGPT – Gemini · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/26_azar_claude.pgn'>26</a> · El Azar – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/27_perplexity_grok.pgn'>27</a> · Perplexity – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/28_qwen_copilot.pgn'>28</a> · Qwen – Copilot · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/29_azar_chatgpt.pgn'>29</a> · El Azar – ChatGPT · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/30_gemini_perplexity.pgn'>30</a> · Gemini – Perplexity · <b>1/2-1/2</b> · triple repetición</li><li><a href='resultado/pgn/31_claude_qwen.pgn'>31</a> · Claude – Qwen · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/32_grok_copilot.pgn'>32</a> · Grok – Copilot · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/33_chatgpt_perplexity.pgn'>33</a> · ChatGPT – Perplexity · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/34_qwen_azar.pgn'>34</a> · Qwen – El Azar · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/35_copilot_gemini.pgn'>35</a> · Copilot – Gemini · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/36_grok_claude.pgn'>36</a> · Grok – Claude · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/37_qwen_chatgpt.pgn'>37</a> · Qwen – ChatGPT · <b>1/2-1/2</b> · triple repetición</li><li><a href='resultado/pgn/38_perplexity_copilot.pgn'>38</a> · Perplexity – Copilot · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/39_azar_grok.pgn'>39</a> · El Azar – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/40_gemini_claude.pgn'>40</a> · Gemini – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/41_chatgpt_copilot.pgn'>41</a> · ChatGPT – Copilot · <b>1/2-1/2</b> · triple repetición</li><li><a href='resultado/pgn/42_grok_qwen.pgn'>42</a> · Grok – Qwen · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/43_claude_perplexity.pgn'>43</a> · Claude – Perplexity · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/44_gemini_azar.pgn'>44</a> · Gemini – El Azar · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/45_grok_chatgpt.pgn'>45</a> · Grok – ChatGPT · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/46_copilot_claude.pgn'>46</a> · Copilot – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/47_qwen_gemini.pgn'>47</a> · Qwen – Gemini · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/48_perplexity_azar.pgn'>48</a> · Perplexity – El Azar · <b>1/2-1/2</b> · triple repetición</li><li><a href='resultado/pgn/49_chatgpt_claude.pgn'>49</a> · ChatGPT – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/50_gemini_grok.pgn'>50</a> · Gemini – Grok · <b>1-0</b> · se le cayó la bandera a las negras</li><li><a href='resultado/pgn/51_azar_copilot.pgn'>51</a> · El Azar – Copilot · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/52_perplexity_qwen.pgn'>52</a> · Perplexity – Qwen · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/53_gemini_chatgpt.pgn'>53</a> · Gemini – ChatGPT · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/54_claude_azar.pgn'>54</a> · Claude – El Azar · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/55_grok_perplexity.pgn'>55</a> · Grok – Perplexity · <b>0-1</b> · se le cayó la bandera a las blancas</li><li><a href='resultado/pgn/56_copilot_qwen.pgn'>56</a> · Copilot – Qwen · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/57_claude_copilot.pgn'>57</a> · Claude – Copilot · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/58_copilot_claude.pgn'>58</a> · Copilot – Claude · <b>0-1</b> · jaque mate</li><li><a href='resultado/pgn/59_claude_copilot.pgn'>59</a> · Claude – Copilot · <b>1-0</b> · jaque mate</li><li><a href='resultado/pgn/60_copilot_claude.pgn'>60</a> · Copilot – Claude · <b>0-1</b> · jaque mate</li></ol>
+<script>document.getElementById("copiar").onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("reglas").textContent);
+document.getElementById("ok").textContent="Copiado";}catch(e){document.getElementById("ok").textContent="Selecciona el texto y cópialo";}};</script>
+</body></html>

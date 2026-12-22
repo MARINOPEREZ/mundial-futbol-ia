@@ -1,0 +1,12 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "5"]
+[White "ChatGPT (ALPHA-NOVA)"]
+[Black "Grok (GrokBlitz)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "se le cayó la bandera a las negras"]
+
+1. Nc3 {[%clk 0:02:59]} 1-0

@@ -1,0 +1,12 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "10"]
+[White "El Azar (El Azar)"]
+[Black "Grok (GrokBlitz)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "se le cayó la bandera a las negras"]
+
+1. h4 {[%clk 0:03:00]} 1-0

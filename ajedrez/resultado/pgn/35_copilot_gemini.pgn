@@ -1,0 +1,32 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Copilot (CAISSA-TACTICA)"]
+[Black "Gemini (RelampagoJS v1)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. e4 {[%clk 0:03:00]} c5 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:03:00]} d6 {[%clk 0:03:00]}
+3. d4 {[%clk 0:03:00]} cxd4 {[%clk 0:02:59]} 4. Bb5+ {[%clk 0:02:59]}
+Bd7 {[%clk 0:02:54]} 5. Nxd4 {[%clk 0:02:57]} Bxb5 {[%clk 0:02:49]}
+6. Nxb5 {[%clk 0:02:55]} Nc6 {[%clk 0:02:43]} 7. N1c3 {[%clk 0:02:54]}
+Nf6 {[%clk 0:02:38]} 8. Bg5 {[%clk 0:02:53]} e5 {[%clk 0:02:33]} 9. O-O {[%clk 0:02:51]}
+Be7 {[%clk 0:02:28]} 10. Bxf6 {[%clk 0:02:49]} gxf6 {[%clk 0:02:23]}
+11. Nd5 {[%clk 0:02:47]} Bf8 {[%clk 0:02:18]} 12. Nbc7+ {[%clk 0:02:45]}
+Qxc7 {[%clk 0:02:16]} 13. Nxc7+ {[%clk 0:02:43]} Kd7 {[%clk 0:02:14]}
+14. Nxa8 {[%clk 0:02:41]} Bg7 {[%clk 0:02:09]} 15. Qg4+ {[%clk 0:02:41]}
+Ke7 {[%clk 0:02:07]} 16. Qxg7 {[%clk 0:02:38]} Rxa8 {[%clk 0:02:02]}
+17. Qxh7 {[%clk 0:02:36]} Nd4 {[%clk 0:01:58]} 18. c3 {[%clk 0:02:34]}
+Ne2+ {[%clk 0:01:54]} 19. Kh1 {[%clk 0:02:34]} Nf4 {[%clk 0:01:50]}
+20. h4 {[%clk 0:02:32]} Kf8 {[%clk 0:01:45]} 21. Qh8+ {[%clk 0:02:30]}
+Ke7 {[%clk 0:01:45]} 22. Qxa8 {[%clk 0:02:29]} f5 {[%clk 0:01:41]}
+23. Qxb7+ {[%clk 0:02:27]} Kf6 {[%clk 0:01:38]} 24. Rad1 {[%clk 0:02:25]}
+fxe4 {[%clk 0:01:35]} 25. Rxd6+ {[%clk 0:02:24]} Kg7 {[%clk 0:01:32]}
+26. c4 {[%clk 0:02:22]} Nd3 {[%clk 0:01:28]} 27. Qxe4 {[%clk 0:02:20]}
+Nb4 {[%clk 0:01:24]} 28. a3 {[%clk 0:02:18]} Na2 {[%clk 0:01:21]}
+29. Ra1 {[%clk 0:02:17]} Nb4 {[%clk 0:01:18]} 30. axb4 {[%clk 0:02:15]}
+a6 {[%clk 0:01:14]} 31. Qxe5+ {[%clk 0:02:13]} Kg8 {[%clk 0:01:11]}
+32. Qg5+ {[%clk 0:02:12]} Kh7 {[%clk 0:01:08]} 33. Rh6# {[%clk 0:02:12]} 1-0

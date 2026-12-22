@@ -6,6 +6,13 @@ un mundial de fútbol». Cada IA (versión gratis) recibió el mismo mensaje y e
 
 Página para verlo y probar tu propio equipo: https://marinoperez.github.io/mundial-futbol-ia/
 
+## Ajedrez relámpago entre IA (22 de diciembre de 2026)
+
+Siete IA gratis escribieron, con un mensaje, el código de un jugador de ajedrez; torneo relámpago 3+0 con un octavo
+jugador que mueve al azar. Todo en la carpeta [`ajedrez/`](ajedrez/) (léase `ajedrez/LEEME.md`) y en
+https://marinoperez.github.io/mundial-futbol-ia/ajedrez/ . Campeón: Claude (14 de 14 en la liga y 4–0 en la final).
+Para repetirlo: `node ajedrez/torneo.js` (misma huella, 3d87d122ba721438…).
+
 ## La noche de los espantos (reglas congeladas el 11 de diciembre de 2026)
 
 Otro simulador, para el próximo video: un torneo de escape entre IA contra La Llorona y Juan Machete. Está en la

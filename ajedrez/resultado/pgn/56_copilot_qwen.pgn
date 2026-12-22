@@ -1,0 +1,21 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "14"]
+[White "Copilot (CAISSA-TACTICA)"]
+[Black "Qwen (QwenChess)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. e4 {[%clk 0:03:00]} Nc6 {[%clk 0:02:55]} 2. Nc3 {[%clk 0:02:58]} Nb4 {[%clk 0:02:48]}
+3. a3 {[%clk 0:02:57]} Nc6 {[%clk 0:02:42]} 4. Nf3 {[%clk 0:02:55]} Na5 {[%clk 0:02:37]}
+5. b4 {[%clk 0:02:53]} Nc6 {[%clk 0:02:32]} 6. b5 {[%clk 0:02:51]} Na5 {[%clk 0:02:27]}
+7. e5 {[%clk 0:02:49]} d6 {[%clk 0:02:23]} 8. Ne4 {[%clk 0:02:47]} dxe5 {[%clk 0:02:18]}
+9. Nxe5 {[%clk 0:02:45]} Nb3 {[%clk 0:02:14]} 10. cxb3 {[%clk 0:02:43]}
+a6 {[%clk 0:02:10]} 11. Bc4 {[%clk 0:02:42]} Qxd2+ {[%clk 0:02:06]}
+12. Bxd2 {[%clk 0:02:39]} e6 {[%clk 0:02:02]} 13. bxa6 {[%clk 0:02:37]}
+bxa6 {[%clk 0:01:57]} 14. O-O {[%clk 0:02:35]} Bb7 {[%clk 0:01:54]}
+15. Qf3 {[%clk 0:02:33]} Bxe4 {[%clk 0:01:48]} 16. Qxf7+ {[%clk 0:02:33]}
+Kd8 {[%clk 0:01:48]} 17. Qxf8# {[%clk 0:02:33]} 1-0

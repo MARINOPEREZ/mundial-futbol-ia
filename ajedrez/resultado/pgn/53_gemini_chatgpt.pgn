@@ -1,0 +1,17 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "14"]
+[White "Gemini (RelampagoJS v1)"]
+[Black "ChatGPT (ALPHA-NOVA)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. e4 {[%clk 0:03:00]} Na6 {[%clk 0:02:59]} 2. Nc3 {[%clk 0:02:59]} Nb8 {[%clk 0:02:58]}
+3. Nf3 {[%clk 0:02:58]} Na6 {[%clk 0:02:58]} 4. Bxa6 {[%clk 0:02:52]}
+Rb8 {[%clk 0:02:57]} 5. Bc4 {[%clk 0:02:47]} Ra8 {[%clk 0:02:56]} 6. d4 {[%clk 0:02:42]}
+Rb8 {[%clk 0:02:55]} 7. O-O {[%clk 0:02:37]} Ra8 {[%clk 0:02:54]} 8. Bf4 {[%clk 0:02:31]}
+Rb8 {[%clk 0:02:53]} 9. Ne5 {[%clk 0:02:26]} Ra8 {[%clk 0:02:53]}
+10. Bxf7# {[%clk 0:02:22]} 1-0

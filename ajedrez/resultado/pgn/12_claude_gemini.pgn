@@ -1,0 +1,36 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "3"]
+[White "Claude (Gambito de Nodos)"]
+[Black "Gemini (RelampagoJS v1)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. d4 {[%clk 0:03:00]} d5 {[%clk 0:03:00]} 2. c4 {[%clk 0:03:00]} e6 {[%clk 0:03:00]}
+3. Nc3 {[%clk 0:03:00]} dxc4 {[%clk 0:02:59]} 4. e3 {[%clk 0:02:56]} Nc6 {[%clk 0:02:53]}
+5. Nf3 {[%clk 0:02:50]} Na5 {[%clk 0:02:48]} 6. Be2 {[%clk 0:02:45]} Nf6 {[%clk 0:02:42]}
+7. Qa4+ {[%clk 0:02:41]} Nc6 {[%clk 0:02:37]} 8. Ne5 {[%clk 0:02:35]}
+Bd6 {[%clk 0:02:32]} 9. Nxc6 {[%clk 0:02:33]} Qd7 {[%clk 0:02:28]}
+10. Ne5 {[%clk 0:02:30]} Qxa4 {[%clk 0:02:23]} 11. Nxa4 {[%clk 0:02:27]}
+Bxe5 {[%clk 0:02:18]} 12. dxe5 {[%clk 0:02:25]} Nd7 {[%clk 0:02:14]}
+13. f4 {[%clk 0:02:21]} b5 {[%clk 0:02:09]} 14. Nc3 {[%clk 0:02:18]} b4 {[%clk 0:02:05]}
+15. Nb5 {[%clk 0:02:16]} c6 {[%clk 0:02:00]} 16. Nc7+ {[%clk 0:02:13]}
+Kf8 {[%clk 0:01:58]} 17. Nxa8 {[%clk 0:02:10]} Bb7 {[%clk 0:01:54]}
+18. Nc7 {[%clk 0:02:07]} Nb6 {[%clk 0:01:50]} 19. Bd2 {[%clk 0:02:04]}
+c5 {[%clk 0:01:46]} 20. O-O {[%clk 0:02:01]} Kg8 {[%clk 0:01:42]}
+21. Rad1 {[%clk 0:01:55]} Be4 {[%clk 0:01:38]} 22. Nb5 {[%clk 0:01:53]}
+a6 {[%clk 0:01:34]} 23. Nd6 {[%clk 0:01:51]} Bc2 {[%clk 0:01:30]}
+24. Bh5 {[%clk 0:01:47]} Bxd1 {[%clk 0:01:26]} 25. Bxf7+ {[%clk 0:01:45]}
+Kf8 {[%clk 0:01:26]} 26. Rxd1 {[%clk 0:01:41]} Ke7 {[%clk 0:01:23]}
+27. Be1 {[%clk 0:01:36]} h6 {[%clk 0:01:19]} 28. Bh4+ {[%clk 0:01:32]}
+g5 {[%clk 0:01:17]} 29. fxg5 {[%clk 0:01:30]} hxg5 {[%clk 0:01:13]}
+30. Bxg5+ {[%clk 0:01:28]} Kf8 {[%clk 0:01:10]} 31. Rf1 {[%clk 0:01:24]}
+Nd5 {[%clk 0:01:07]} 32. Bxe6+ {[%clk 0:01:23]} Kg7 {[%clk 0:01:04]}
+33. Bxd5 {[%clk 0:01:21]} c3 {[%clk 0:01:02]} 34. Bf6+ {[%clk 0:01:17]}
+Kh7 {[%clk 0:00:59]} 35. Bxh8 {[%clk 0:01:15]} Kxh8 {[%clk 0:00:56]}
+36. e6 {[%clk 0:01:12]} cxb2 {[%clk 0:00:53]} 37. e7 {[%clk 0:01:10]} a5 {[%clk 0:00:51]}
+38. e8=Q+ {[%clk 0:01:08]} Kh7 {[%clk 0:00:48]} 39. Be4+ {[%clk 0:01:05]}
+Kg7 {[%clk 0:00:46]} 40. Qf8# {[%clk 0:01:05]} 1-0

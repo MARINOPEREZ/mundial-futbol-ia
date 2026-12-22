@@ -1,0 +1,27 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Perplexity (Alfil Implacable)"]
+[Black "ChatGPT (ALPHA-NOVA)"]
+[Opening "Posición inicial"]
+[Result "1-0"]
+[TimeControl "180"]
+[Termination "jaque mate"]
+
+1. e4 {[%clk 0:03:00]} Na6 {[%clk 0:02:59]} 2. d4 {[%clk 0:02:59]} Nb8 {[%clk 0:02:58]}
+3. a4 {[%clk 0:02:57]} Na6 {[%clk 0:02:57]} 4. c4 {[%clk 0:02:56]} Nb8 {[%clk 0:02:56]}
+5. b4 {[%clk 0:02:55]} Na6 {[%clk 0:02:55]} 6. b5 {[%clk 0:02:54]} Nb8 {[%clk 0:02:54]}
+7. f4 {[%clk 0:02:53]} Na6 {[%clk 0:02:54]} 8. bxa6 {[%clk 0:02:51]} Rb8 {[%clk 0:02:53]}
+9. Qb3 {[%clk 0:02:50]} Ra8 {[%clk 0:02:52]} 10. axb7 {[%clk 0:02:49]}
+Rb8 {[%clk 0:02:51]} 11. bxc8=Q {[%clk 0:02:48]} Ra8 {[%clk 0:02:50]}
+12. Qxd8+ {[%clk 0:02:47]} Rxd8 {[%clk 0:02:49]} 13. g4 {[%clk 0:02:45]}
+Rc8 {[%clk 0:02:49]} 14. Qb7 {[%clk 0:02:44]} Rd8 {[%clk 0:02:48]}
+15. Qxc7 {[%clk 0:02:43]} Ra8 {[%clk 0:02:47]} 16. Qb7 {[%clk 0:02:42]}
+Rd8 {[%clk 0:02:46]} 17. Qxa7 {[%clk 0:02:41]} Rc8 {[%clk 0:02:45]}
+18. h4 {[%clk 0:02:39]} Rd8 {[%clk 0:02:44]} 19. d5 {[%clk 0:02:38]} Rc8 {[%clk 0:02:43]}
+20. h5 {[%clk 0:02:37]} Rd8 {[%clk 0:02:42]} 21. e5 {[%clk 0:02:36]} Rc8 {[%clk 0:02:41]}
+22. a5 {[%clk 0:02:35]} Rd8 {[%clk 0:02:40]} 23. a6 {[%clk 0:02:33]} Rc8 {[%clk 0:02:39]}
+24. Qb7 {[%clk 0:02:32]} Rd8 {[%clk 0:02:38]} 25. a7 {[%clk 0:02:31]}
+Nh6 {[%clk 0:02:37]} 26. a8=Q {[%clk 0:02:30]} Ng8 {[%clk 0:02:36]}
+27. Qa5 {[%clk 0:02:29]} Rc8 {[%clk 0:02:35]} 28. Qxc8# {[%clk 0:02:28]} 1-0

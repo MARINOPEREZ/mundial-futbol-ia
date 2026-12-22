@@ -1,0 +1,40 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "11"]
+[White "ChatGPT (ALPHA-NOVA)"]
+[Black "Copilot (CAISSA-TACTICA)"]
+[Opening "Posición inicial"]
+[Result "1/2-1/2"]
+[TimeControl "180"]
+[Termination "triple repetición"]
+
+1. Nc3 {[%clk 0:02:59]} Nc6 {[%clk 0:02:59]} 2. Nf3 {[%clk 0:02:58]} Nf6 {[%clk 0:02:58]}
+3. a4 {[%clk 0:02:57]} a5 {[%clk 0:02:56]} 4. d4 {[%clk 0:02:56]} d5 {[%clk 0:02:54]}
+5. h4 {[%clk 0:02:55]} Bf5 {[%clk 0:02:53]} 6. Be3 {[%clk 0:02:54]} h5 {[%clk 0:02:51]}
+7. b3 {[%clk 0:02:53]} Ne4 {[%clk 0:02:50]} 8. Bd2 {[%clk 0:02:51]} Nxd2 {[%clk 0:02:49]}
+9. Qxd2 {[%clk 0:02:50]} Nb4 {[%clk 0:02:48]} 10. e4 {[%clk 0:02:49]}
+dxe4 {[%clk 0:02:46]} 11. Ne5 {[%clk 0:02:48]} Qxd4 {[%clk 0:02:45]}
+12. Bb5+ {[%clk 0:02:47]} c6 {[%clk 0:02:43]} 13. Qxd4 {[%clk 0:02:46]}
+Nxc2+ {[%clk 0:02:42]} 14. Kf1 {[%clk 0:02:45]} Nxd4 {[%clk 0:02:40]}
+15. Bc4 {[%clk 0:02:43]} f6 {[%clk 0:02:39]} 16. Bf7+ {[%clk 0:02:42]}
+Kd8 {[%clk 0:02:39]} 17. Ng6 {[%clk 0:02:41]} Bxg6 {[%clk 0:02:37]}
+18. Bxg6 {[%clk 0:02:40]} f5 {[%clk 0:02:35]} 19. Rd1 {[%clk 0:02:39]}
+e5 {[%clk 0:02:34]} 20. Bxf5 {[%clk 0:02:38]} Kc7 {[%clk 0:02:32]}
+21. Bg6 {[%clk 0:02:37]} Kb8 {[%clk 0:02:30]} 22. Rb1 {[%clk 0:02:35]}
+b5 {[%clk 0:02:28]} 23. axb5 {[%clk 0:02:34]} cxb5 {[%clk 0:02:26]}
+24. Nxe4 {[%clk 0:02:33]} a4 {[%clk 0:02:25]} 25. f4 {[%clk 0:02:32]}
+exf4 {[%clk 0:02:23]} 26. g4 {[%clk 0:02:31]} hxg4 {[%clk 0:02:21]}
+27. bxa4 {[%clk 0:02:29]} Rxa4 {[%clk 0:02:19]} 28. h5 {[%clk 0:02:28]}
+f3 {[%clk 0:02:17]} 29. Rh4 {[%clk 0:02:27]} b4 {[%clk 0:02:15]}
+30. Rxg4 {[%clk 0:02:26]} b3 {[%clk 0:02:13]} 31. Kg1 {[%clk 0:02:24]}
+Ra2 {[%clk 0:02:10]} 32. Kh1 {[%clk 0:02:23]} b2 {[%clk 0:02:08]}
+33. Rg5 {[%clk 0:02:22]} Be7 {[%clk 0:02:06]} 34. Re5 {[%clk 0:02:21]}
+Ra1 {[%clk 0:02:05]} 35. Nd2 {[%clk 0:02:20]} Rxb1+ {[%clk 0:02:03]}
+36. Bxb1 {[%clk 0:02:19]} Bd6 {[%clk 0:02:01]} 37. Rd5 {[%clk 0:02:17]}
+f2 {[%clk 0:02:00]} 38. Rxd4 {[%clk 0:02:16]} Rxh5+ {[%clk 0:01:59]}
+39. Kg2 {[%clk 0:02:15]} Be5 {[%clk 0:01:57]} 40. Rb4+ {[%clk 0:02:14]}
+Kc7 {[%clk 0:01:56]} 41. Kxf2 {[%clk 0:02:12]} Rh2+ {[%clk 0:01:55]}
+42. Ke1 {[%clk 0:02:11]} Rh1+ {[%clk 0:01:54]} 43. Kf2 {[%clk 0:02:10]}
+Rh2+ {[%clk 0:01:53]} 44. Ke1 {[%clk 0:02:09]} Rh1+ {[%clk 0:01:52]}
+45. Kf2 {[%clk 0:02:07]} Rh2+ {[%clk 0:01:51]} 1/2-1/2

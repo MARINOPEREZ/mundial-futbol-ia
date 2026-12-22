@@ -1,0 +1,12 @@
+[Event "Torneo relámpago de IA (MenteXYZ)"]
+[Site "Simulador de MenteXYZ"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Grok (GrokBlitz)"]
+[Black "Claude (Gambito de Nodos)"]
+[Opening "Posición inicial"]
+[Result "0-1"]
+[TimeControl "180"]
+[Termination "se le cayó la bandera a las blancas"]
+
+0-1
