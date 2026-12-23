@@ -1,0 +1,17 @@
+{
+ "ChatGPT": {"ia": "ChatGPT", "color": "#10a37f"},
+ "Gemini": {"ia": "Gemini", "color": "#2563eb"},
+ "Claude": {"ia": "Claude", "color": "#ea580c"},
+ "Grok": {"ia": "Grok", "color": "#1f2937"},
+ "Copilot": {"ia": "Copilot", "color": "#c026d3"},
+ "Qwen": {"ia": "Qwen", "color": "#f1f5f9"},
+ "Perplexity": {"ia": "Perplexity", "color": "#facc15"},
+ "El Azar": {"ia": "El Azar", "color": "#94a3b8"},
+ "Lector": {"ia": "Lector", "color": "#0ea5e9"},
+ "Suave": {"ia": "Suave", "color": "#84cc16"},
+ "Equilibrio": {"ia": "Equilibrio", "color": "#a855f7"},
+ "Predecible": {"ia": "Predecible", "color": "#f43f5e"},
+ "Fuerte": {"ia": "Fuerte", "color": "#78716c"},
+ "Al medio": {"ia": "Al medio", "color": "#14b8a6"},
+ "Simulacro": {"ia": "Simulacro", "color": "#ea580c"}
+}

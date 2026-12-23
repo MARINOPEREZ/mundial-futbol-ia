@@ -1,0 +1,10 @@
+[
+ {"id": "chatgpt", "ia": "ChatGPT", "nombre": "ChatGPT", "archivo": "cerebros/chatgpt.js"},
+ {"id": "gemini", "ia": "Gemini", "nombre": "Gemini", "archivo": "cerebros/gemini.js"},
+ {"id": "claude", "ia": "Claude", "nombre": "Claude", "archivo": "cerebros/claude.js"},
+ {"id": "grok", "ia": "Grok", "nombre": "Grok", "archivo": "cerebros/grok.js"},
+ {"id": "copilot", "ia": "Copilot", "nombre": "Copilot", "archivo": "cerebros/copilot.js"},
+ {"id": "qwen", "ia": "Qwen", "nombre": "Qwen", "archivo": "cerebros/qwen.js"},
+ {"id": "perplexity", "ia": "Perplexity", "nombre": "Perplexity", "archivo": "cerebros/perplexity.js"},
+ {"id": "azar", "ia": "El Azar", "nombre": "El Azar", "archivo": "tontos/azar.js"}
+]

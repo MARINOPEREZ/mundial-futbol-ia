@@ -1,0 +1,17 @@
+LIGA
+  #  Jugador              Pts   G  E  P   GF  GC   Dif  Fallos
+  1  Claude                25  25  0  3  100  67    33  0
+  2  Copilot               20  20  0  8   97  70    27  0
+  3  Perplexity            18  18  0 10   87  74    13  0
+  4  ChatGPT               17  17  0 11   78  65    13  0
+  5  Gemini                13  13  0 15   77  88   -11  0
+  6  Grok                   9   9  0 19   85 100   -15  0
+  7  Qwen                   6   6  0 22   88 112   -24  0
+  8  El Azar                4   4  0 24   82 118   -36  0
+
+FINAL (al mejor de 3): Claude contra Copilot
+  Tanda 1: Claude 5–3 Copilot → Claude
+  Tanda 2: Copilot 4–5 Claude → Claude
+CAMPEÓN: Claude
+
+Semilla 20261222 · huella c983f6d81a9b47e0 · segunda pasada IGUAL · 58.3 s

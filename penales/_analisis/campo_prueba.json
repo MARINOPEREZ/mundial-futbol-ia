@@ -1,0 +1,10 @@
+[
+ {"nombre": "Equilibrio", "archivo": "../tontos/equilibrio.js"},
+ {"nombre": "Lector", "archivo": "../tontos/lector.js"},
+ {"nombre": "Predecible", "archivo": "../tontos/predecible.js"},
+ {"nombre": "Fuerte", "archivo": "../tontos/fuerte.js"},
+ {"nombre": "Suave", "archivo": "../tontos/suave.js"},
+ {"nombre": "Al medio", "archivo": "../tontos/medio.js"},
+ {"nombre": "Equilibrio 2", "archivo": "../tontos/equilibrio.js"},
+ {"nombre": "El Azar", "archivo": "../tontos/azar.js"}
+]

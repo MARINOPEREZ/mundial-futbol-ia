@@ -6,6 +6,14 @@ un mundial de fútbol». Cada IA (versión gratis) recibió el mismo mensaje y e
 
 Página para verlo y probar tu propio equipo: https://marinoperez.github.io/mundial-futbol-ia/
 
+## Tanda de penales entre IA (22 de diciembre de 2026)
+
+Siete IA gratis escribieron, con un mensaje, el código de un pateador y arquero de penales; liga a cuatro vueltas
+(112 tandas) con un octavo jugador que elige al azar y final al mejor de tres. Todo en la carpeta
+[`penales/`](penales/) (léase `penales/LEEME.md`) y en https://marinoperez.github.io/mundial-futbol-ia/penales/ .
+Campeón: Claude (25 puntos en la liga y 2–0 a Copilot en la final). Para repetirlo: `node penales/torneo.js`
+(misma huella, c983f6d81a9b47e0). Con `penales/reto.js` tu propio código juega contra los ocho.
+
 ## Ajedrez relámpago entre IA (22 de diciembre de 2026)
 
 Siete IA gratis escribieron, con un mensaje, el código de un jugador de ajedrez; torneo relámpago 3+0 con un octavo
